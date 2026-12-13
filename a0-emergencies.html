@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emergencies — Starter (A0) &middot; Practical Vocabulary</title>
+<style>
+:root{--navy:#1B2A49;--teal:#0E8A6B;--teal-lt:#E6F5F0;--line:#D3CBBB;--muted:#566176;--bg:#FBF8F2;--ok:#1E8E4E;--okbg:#E3F5EA;--bad:#C0392B;--badbg:#FBE7E4;--amb:#A86A0B;--ambbg:#FFF1CF;--r:14px}
+*{box-sizing:border-box}
+html{font-size:18px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--navy);background:var(--bg);line-height:1.5}
+button{font:inherit;color:inherit}
+button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{background:#fff;border-bottom:3px solid var(--teal)}
+.header-inner{max-width:1100px;margin:0 auto;padding:.45rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between}
+.kicker{margin:0;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+h1{margin:0;font-size:1.45rem;line-height:1.2}
+.toolbar{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.set-switch{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.set-label{font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--muted)}
+.set-btn,.tool{font-size:.88rem;font-weight:700;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:999px;padding:.3rem .85rem;min-height:44px;cursor:pointer}
+.set-btn .sub{display:block;font-size:.68rem;font-weight:600;opacity:.85;line-height:1.1}
+.set-btn.is-on{background:var(--navy);color:#fff}
+#btn-polish-help{display:none!important}
+#btn-pl-a0[aria-pressed=true]{background:var(--teal-lt);border-color:var(--teal)}
+.nav{max-width:1100px;margin:0 auto;padding:.4rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tab{font-weight:800;font-size:1rem;padding:.4rem 1rem;min-height:46px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.tab[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+main{max-width:1100px;margin:0 auto;padding:.4rem 1rem 2.5rem}
+.panel[hidden],#all20[hidden]{display:none}
+body.show-all .panel{display:none}
+h2{font-size:1.3rem;margin:.3rem 0 .1rem}
+.lead{margin:.1rem 0;font-size:1rem}
+.pl{display:block;font-style:italic;font-size:.86em;color:var(--muted);font-weight:500;line-height:1.4}
+.pl-inline{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:.8rem;margin-top:.7rem}
+.card{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.7rem .9rem;display:grid;grid-template-columns:140px minmax(0,1fr);gap:.2rem .9rem;align-items:start;min-width:0}
+.card .icobox{grid-row:1/3;width:140px;height:100px;border-radius:10px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pic{display:block}.pic img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}.pic .fb{display:none}.pic.nophoto img{display:none}.pic.nophoto .fb{display:block}
+.icobox .pic{width:100%;height:100%}
+.card .icon{width:84px;height:84px}
+.term{margin:0;font-size:1.5rem;line-height:1.2;font-weight:800}
+.pron{margin:.05rem 0;font-size:.95rem;color:var(--muted)}
+.pron b{color:var(--navy);font-size:1.05rem}
+.plmain{font-size:1.12rem;font-style:normal;color:var(--navy);font-weight:700;margin:.1rem 0}
+.audio{min-height:44px;padding:.2rem .9rem;border-radius:10px;border:2px solid var(--navy);background:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.audio.mini{padding:.2rem .6rem;min-width:48px}
+.audio:active{background:var(--teal-lt)}
+.arow{display:flex;gap:.45rem;flex-wrap:wrap;margin:.3rem 0}
+.phrase{grid-column:1/3;border-top:1px dashed var(--line);padding-top:.45rem;display:flex;align-items:center;gap:.6rem}
+.ph{font-size:1.15rem;font-weight:700}
+.phpl{grid-column:1/3;margin-top:-.2rem}
+.bank{position:sticky;top:0;z-index:5;background:var(--bg);padding:.4rem 0 .5rem;border-bottom:1px solid var(--line);margin-top:.4rem}
+.bank-head{font-size:.74rem;font-weight:800;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.bank-words{display:flex;flex-wrap:wrap;gap:.5rem;min-height:48px}
+.tile,.chip{font-weight:700;font-size:1.05rem;min-height:46px;padding:.3rem 1rem;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.tile.sel{outline:3px solid var(--teal);outline-offset:1px;background:var(--teal-lt)}
+.chip{background:var(--navy);color:#fff;min-height:40px;padding:.15rem .8rem}
+.empty-note{font-size:.92rem;color:var(--muted);align-self:center}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:.55rem;margin-top:.6rem}
+.tbox{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.4rem .7rem;display:grid;grid-template-columns:76px minmax(0,1fr) minmax(8.5rem,auto);gap:.7rem;align-items:center;cursor:pointer;min-width:0}
+.tbox .pic{width:72px;height:50px;border-radius:8px;overflow:hidden;outline:1px solid var(--line)}
+.tbox .icon{width:52px;height:52px}
+.tbox .plterm{font-size:1.15rem;font-weight:700;font-style:normal;color:var(--navy)}
+.tbox .tslot,.psent .slot{min-height:46px;min-width:8.5rem;border:2px dashed var(--navy);border-radius:10px;display:inline-flex;align-items:center;justify-content:center;padding:.1rem;background:#fff}
+.tbox.ok,.psent .slot.ok{border-color:var(--ok);background:var(--okbg)}
+.tbox.bad,.psent .slot.bad{border-color:var(--bad);background:var(--badbg)}
+.tbox.miss,.psent .slot.miss{border-color:var(--amb);background:var(--ambbg)}
+.tbox.shown,.psent .slot.shown{border-color:var(--teal);background:var(--teal-lt)}
+.psent{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.55rem .8rem;margin:.55rem 0;display:grid;grid-template-columns:auto 1fr;gap:.2rem .7rem;align-items:center}
+.psent .stext{font-size:1.25rem;font-weight:600;line-height:2.4}
+.psent .pl{grid-column:2}
+.psent .slot{margin:0 .2rem;vertical-align:middle}
+.psent .slot.ok{border-style:solid}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 .2rem}
+.btn{font-weight:800;font-size:1rem;min-height:48px;padding:.35rem 1.2rem;border-radius:10px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
+.btn-gold{background:#F2B544;border-color:#F2B544;color:var(--navy)}.btn-ghost{background:#fff;color:var(--navy)}
+.feedback{min-height:1.5rem;font-weight:700;margin:.3rem 0}
+.feedback.good{color:var(--ok)}.feedback.warn{color:var(--amb)}.feedback.err{color:var(--bad)}
+.qcard{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.6rem .85rem;margin:.6rem 0}
+.qcard.ok{border-color:var(--ok);background:var(--okbg)}
+.qcue{display:flex;align-items:center;gap:.6rem;margin:0;font-size:1.15rem;font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.5rem;margin:.55rem 0 .2rem}
+.opt{min-height:54px;font-size:1.15rem;font-weight:800;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.amber{background:var(--ambbg);border-color:var(--amb);color:var(--amb);cursor:default}
+.opt.shown{background:var(--teal-lt);border-color:var(--teal)}
+.qwhy{min-height:1.4rem;margin:.2rem 0;font-weight:700;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.qwhy.ok{color:var(--ok)}.qwhy.amber{color:var(--amb)}
+#audio-note{color:var(--amb);font-weight:700;margin:.4rem 0}
+#all20 h2{margin-top:.6rem}
+.sheet{width:100%;border-collapse:collapse;background:#fff;margin-top:.6rem}
+.sheet th,.sheet td{border:1px solid var(--line);padding:.35rem .6rem;text-align:left;vertical-align:middle}
+.sheet th{background:var(--teal-lt);font-size:.85rem}
+.sheet .setrow td{background:#F1ECE0;font-weight:800}
+.sheet .icon{width:40px;height:40px}
+.sheet .pic{width:56px;height:40px;border-radius:6px;overflow:hidden;outline:1px solid var(--line)}
+.sheet tr:not(.setrow) td:first-child{width:68px;padding:.25rem .4rem}
+#credits{max-width:1100px;margin:.5rem auto 0;padding:.4rem 1rem;font-size:.82rem;color:var(--muted)}#credits summary{cursor:pointer;font-weight:700;min-height:32px}#credits ul{margin:.4rem 0 0;padding-left:1.1rem;columns:2 360px}#credits li{margin:.15rem 0;break-inside:avoid}#credits a{color:var(--muted)}
+.sheet .en{font-size:1.15rem;font-weight:800}
+footer{max-width:1100px;margin:0 auto;padding:.5rem 1rem 1.5rem;color:var(--muted);font-size:.8rem}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.card{grid-template-columns:110px minmax(0,1fr)}.card .icobox{width:110px;height:80px}.tbox{grid-template-columns:64px 1fr}.tbox .pic{width:60px;height:42px}.tbox .tslot{grid-column:1/3}}
+@media print{.nav,.toolbar,.row,.audio,#audio-note{display:none!important}.panel{display:none!important}#all20{display:block!important}body{background:#fff}}
+</style>
+<style id="web-polish-css">body.esl-pl-off .pl-hint,body.esl-pl-off .pl-inline,body.esl-pl-off .pl-mark,body.esl-pl-off .chip-pl,body.esl-pl-off .pl:not(button):not(input):not(select):not(textarea),body.esl-pl-off [lang='pl']:not(button):not(input):not(select):not(textarea){display:none!important}</style>
+</head>
+<body>
+
+<a class="skip" href="#main" style="position:absolute;left:-999px">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+ <div class="header-text"><p class="kicker">CEFR A0 &nbsp;&middot;&nbsp; Absolute Beginner &nbsp;&middot;&nbsp; Practical Vocabulary</p><h1>Emergencies — Starter (A0)</h1></div>
+ <div class="toolbar">
+  <div class="set-switch" id="set-toggle" role="group" aria-label="Choose a set of 5 words"><span class="set-label">Set</span></div>
+  <button type="button" class="tool" id="btn-all" aria-pressed="false">All 20 words <span class="pl-inline">/ Wszystkie 20</span></button>
+  <button type="button" class="tool" id="btn-pl-a0" aria-pressed="true">Polish help <span class="pl-slash">/ Pomoc po polsku</span>: <b id="pl-state">ON</b></button>
+ </div></div>
+ <nav class="nav" role="tablist" aria-label="Lesson sections">
+  <button type="button" class="tab" role="tab" data-tab="learn" aria-selected="true">1. Learn <span class="pl-inline">/ Poznaj</span></button>
+  <button type="button" class="tab" role="tab" data-tab="match" aria-selected="false">2. Match <span class="pl-inline">/ Dopasuj</span></button>
+  <button type="button" class="tab" role="tab" data-tab="phrases" aria-selected="false">3. Phrases <span class="pl-inline">/ Zwroty</span></button>
+  <button type="button" class="tab" role="tab" data-tab="check" aria-selected="false">4. Check <span class="pl-inline">/ Sprawdź</span></button>
+ </nav>
+</header>
+<main id="main">
+ <p id="audio-note" hidden>Audio is not available on this device. <span class="pl" lang="pl">Dźwięk nie działa na tym urządzeniu.</span></p>
+ <section id="all20" hidden aria-label="All 20 words">
+  <h2>All 20 words <span class="pl-inline">/ Wszystkie 20 słów</span></h2>
+  <table class="sheet" id="sheet"></table>
+ </section>
+ <section class="panel" id="p-learn" role="tabpanel">
+  <h2 id="set-title"></h2>
+  <p class="lead">Look, listen and say each word. Press <strong>Listen</strong> or <strong>Slow</strong>.</p>
+  <p class="pl" lang="pl">Patrz, słuchaj i powtarzaj każde słowo. Naciśnij Listen (słuchaj) albo Slow (wolno).</p>
+  <div class="grid" id="cards"></div>
+ </section>
+ <section class="panel" id="p-match" role="tabpanel" hidden>
+  <h2>Polish &harr; English</h2>
+  <p class="lead">Click an English word, then click the Polish word it matches. Click a word in a box to take it back.</p>
+  <p class="pl" lang="pl">Kliknij angielskie słowo, a potem polskie słowo, które do niego pasuje. Kliknij słowo w ramce, żeby je cofnąć.</p>
+  <div class="bank" id="m-bank"></div><div class="tgrid" id="m-targets"></div>
+  <div class="row"><button type="button" class="btn" id="m-check">Check</button><button type="button" class="btn btn-gold" id="m-show">Show answers</button><button type="button" class="btn btn-ghost" id="m-reset">Try again</button></div>
+  <p class="pl" lang="pl">Check — sprawdź. Show answers — pokaż odpowiedzi. Try again — jeszcze raz.</p>
+  <div class="feedback" id="m-fb" aria-live="polite"></div>
+ </section>
+ <section class="panel" id="p-phrases" role="tabpanel" hidden>
+  <h2>Short phrases</h2>
+  <p class="lead">Finish each phrase. Click a word in the bank, then click the gap.</p>
+  <p class="pl" lang="pl">Dokończ każdy zwrot. Kliknij słowo w banku, a potem lukę w zdaniu.</p>
+  <div class="bank" id="p-bank"></div><div id="p-sents"></div>
+  <div class="row"><button type="button" class="btn" id="p-check">Check</button><button type="button" class="btn btn-gold" id="p-show">Show answers</button><button type="button" class="btn btn-ghost" id="p-reset">Try again</button></div>
+  <div class="feedback" id="p-fb" aria-live="polite"></div>
+ </section>
+ <section class="panel" id="p-check" role="tabpanel" hidden>
+  <h2>Quick check</h2>
+  <p class="lead">Read the clue and choose the English word. There is no rush.</p>
+  <p class="pl" lang="pl">Przeczytaj wskazówkę i wybierz angielskie słowo. Nie ma pośpiechu. Jak powiesz to po angielsku?</p>
+  <div id="q-list"></div>
+  <div class="feedback" id="q-fb" aria-live="polite"></div>
+  <div class="row"><button type="button" class="btn btn-gold" id="q-show">Show answers</button><button type="button" class="btn btn-ghost" id="q-reset">Try again</button></div>
+ </section>
+</main>
+<footer><details id="credits"><summary>Photo credits (Wikimedia Commons)</summary><ul id="credit-list"></ul></details><p>Original Starter (A0) vocabulary for experienced adult learners. Emergency services, first aid and fire safety terms used in the UK; Polish gives the usual Polish term (e.g. apteczka, folia NRC), not a word-for-word translation. In Poland and across the EU the emergency number is 112. Pronunciation hints use Polish spelling: CAPITALS = stressed part, (th) = tongue between the teeth.</p></footer>
+
+<script>window.LESSON_DATA={"title": "Emergencies — Starter (A0)", "sets": [{"name": "Emergency Services", "pl": "Służby ratunkowe", "words": [{"w": "ambulance", "pron": "EM-bju-lens", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "karetka (pogotowia)", "ph": "Call an ambulance", "phpl": "Wezwij karetkę", "cue": "A vehicle for sick and hurt people.", "cuepl": "Pojazd dla chorych i rannych.", "photo": "img/emergencies/ambulance.jpg", "credit": {"author": "Wlodek k1", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Airfield_in_Gliwice-Drop_Zone_Silesia,_2026.09.26_18.jpg"}, "opts": ["fire engine", "rescue helicopter", "lifeboat", "ambulance"]}, {"w": "fire engine", "pron": "FA-jer EN-dżyn", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "wóz strażacki", "ph": "Let the fire engine pass", "phpl": "Przepuść wóz strażacki", "cue": "A big red truck for fires.", "cuepl": "Duży czerwony wóz do gaszenia pożarów.", "photo": "img/emergencies/fire-engine.jpg", "credit": {"author": "Alf van Beem", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Fire_engine_Scania_in_Malmo_pic1.JPG"}, "opts": ["rescue helicopter", "ambulance", "lifeboat", "fire engine"]}, {"w": "police car", "pron": "po-LIS KAR", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "radiowóz", "ph": "Stop for the police car", "phpl": "Zatrzymaj się dla radiowozu", "cue": "A car for the police.", "cuepl": "Samochód policji.", "photo": "img/emergencies/police-car.jpg", "credit": {"author": "MichalPL", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Toyota_Auris_Hybrid_police_car_in_Poland.jpg"}, "opts": ["fire engine", "rescue helicopter", "ambulance", "police car"]}, {"w": "rescue helicopter", "pron": "RES-kju HE-li-kop-ter", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "śmigłowiec ratunkowy (LPR)", "ph": "The rescue helicopter is landing", "phpl": "Śmigłowiec ratunkowy ląduje", "cue": "It flies hurt people to hospital.", "cuepl": "Przewozi rannych do szpitala.", "photo": "img/emergencies/rescue-helicopter.jpg", "credit": {"author": "Chris from Poznań, Poland", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Eurocopter_EC-135P-2,_Lotnicze_Pogotowie_Ratunkowe_(Helicopter_Emergency_Medical_Service),_rescue_action_in_Brodnica_(Poland)_(6125105926).jpg"}, "opts": ["ambulance", "lifeboat", "police car", "rescue helicopter"]}, {"w": "lifeboat", "pron": "LAJF-bołt", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "łódź ratunkowa", "ph": "Launch the lifeboat", "phpl": "Zwoduj łódź ratunkową", "cue": "A boat that saves people at sea.", "cuepl": "Łódź, która ratuje ludzi na morzu.", "photo": "img/emergencies/lifeboat.jpg", "credit": {"author": "Ojsyork", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Eyemouth_Shannon-class_RNLI_lifeboat_13-29_Helen_Hastings_(ON_1335)_in_2019_No.2.jpg"}, "opts": ["police car", "rescue helicopter", "ambulance", "lifeboat"]}], "matchOrder": [0, 3, 1, 4, 2]}, {"name": "First Aid", "pl": "Pierwsza pomoc", "words": [{"w": "first aid kit", "pron": "FERST EJD KIT", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "apteczka", "ph": "Get the first aid kit", "phpl": "Przynieś apteczkę", "cue": "A box with things for first aid.", "cuepl": "Pudełko z rzeczami do pierwszej pomocy.", "photo": "img/emergencies/first-aid-kit.jpg", "credit": {"author": "Friedrich Haag", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Erste_Hilfe_003_2026_02_17.jpg"}, "opts": ["bandage", "stretcher", "defibrillator", "first aid kit"]}, {"w": "bandage", "pron": "BEN-dydż", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "bandaż", "ph": "Wrap the bandage tightly", "phpl": "Owiń mocno bandażem", "cue": "A long strip of cloth for a wound.", "cuepl": "Długi pasek materiału na ranę.", "photo": "img/emergencies/bandage.jpg", "credit": {"author": "Acabashi", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Bandaged_orthopedic_plaster_splint.jpg"}, "opts": ["plaster", "first aid kit", "stretcher", "bandage"]}, {"w": "plaster", "pron": "PLAS-ter", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "plaster (z opatrunkiem)", "ph": "Put on a plaster", "phpl": "Przyklej plaster", "cue": "A small sticky strip for a cut.", "cuepl": "Mały przylepny pasek na skaleczenie.", "photo": "img/emergencies/plaster.jpg", "credit": {"author": "Foto: Jonn Leffmann", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Pl%C3%A5ster_-_Adhesive_bandage_-_2025.jpg"}, "opts": ["stretcher", "first aid kit", "defibrillator", "plaster"]}, {"w": "defibrillator", "pron": "di-FI-bry-lej-ter", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "defibrylator (AED)", "ph": "Bring the defibrillator", "phpl": "Przynieś defibrylator", "cue": "It gives the heart an electric shock.", "cuepl": "Daje sercu impuls elektryczny.", "photo": "img/emergencies/defibrillator.jpg", "credit": {"author": "Tanja-Denise Schantz", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Defibrillator-809447_1920.jpg"}, "opts": ["stretcher", "plaster", "first aid kit", "defibrillator"]}, {"w": "stretcher", "pron": "STRE-czer", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "nosze", "ph": "Lift the stretcher", "phpl": "Podnieś nosze", "cue": "A bed for carrying a hurt person.", "cuepl": "Leżanka do przenoszenia rannego.", "photo": "img/emergencies/stretcher.jpg", "credit": {"author": "Ka23 13", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Stretcher_20230603_120927.jpg"}, "opts": ["plaster", "bandage", "first aid kit", "stretcher"]}], "matchOrder": [1, 3, 4, 2, 0]}, {"name": "Fire Safety", "pl": "Ochrona przeciwpożarowa", "words": [{"w": "fire extinguisher", "pron": "FA-jer eks-TYN-głi-szer", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "gaśnica", "ph": "Use the fire extinguisher", "phpl": "Użyj gaśnicy", "cue": "It sprays foam or powder on a fire.", "cuepl": "Rozpyla pianę lub proszek na ogień.", "photo": "img/emergencies/fire-extinguisher.jpg", "credit": {"author": "Fumikas Sagisavas", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Trolley_type_dry_powder_fire_extinguisher.jpg"}, "opts": ["fire hydrant", "smoke alarm", "fire blanket", "fire extinguisher"]}, {"w": "smoke alarm", "pron": "SMOŁK e-LARM", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "czujka dymu", "ph": "Test the smoke alarm", "phpl": "Sprawdź czujkę dymu", "cue": "It beeps when there is smoke.", "cuepl": "Piszczy, gdy jest dym.", "photo": "img/emergencies/smoke-alarm.jpg", "credit": {"author": "Georg Pik", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Smoke_detector,_Russia_(11).jpg"}, "opts": ["fire hydrant", "emergency exit", "fire blanket", "smoke alarm"]}, {"w": "fire blanket", "pron": "FA-jer BLEN-kyt", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "koc gaśniczy", "ph": "Pull out the fire blanket", "phpl": "Wyciągnij koc gaśniczy", "cue": "You put it over a small fire.", "cuepl": "Przykrywasz nim mały pożar.", "photo": "img/emergencies/fire-blanket.jpg", "credit": {"author": "247homerescue", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:247_Home_Rescue_fire_blanket.jpg"}, "opts": ["emergency exit", "smoke alarm", "fire hydrant", "fire blanket"]}, {"w": "emergency exit", "pron": "i-MER-dżen-si EK-syt", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "wyjście ewakuacyjne", "ph": "Use the emergency exit", "phpl": "Skorzystaj z wyjścia ewakuacyjnego", "cue": "The way out when there is danger.", "cuepl": "Droga na zewnątrz w razie zagrożenia.", "photo": "img/emergencies/emergency-exit.jpg", "credit": {"author": "User:HarJIT", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Emergency_exit_UK_007.jpg"}, "opts": ["fire blanket", "smoke alarm", "fire hydrant", "emergency exit"]}, {"w": "fire hydrant", "pron": "FA-jer HAJ-drent", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "hydrant", "ph": "Don't block the fire hydrant", "phpl": "Nie zastawiaj hydrantu", "cue": "Firefighters get water from it.", "cuepl": "Strażacy biorą z niego wodę.", "photo": "img/emergencies/fire-hydrant.jpg", "credit": {"author": "Albertyanks  Albert Jankowski", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Poland._Fire_hydrants_001.JPG"}, "opts": ["fire blanket", "emergency exit", "smoke alarm", "fire hydrant"]}], "matchOrder": [2, 4, 1, 0, 3]}, {"name": "Home & Road Hazards", "pl": "Zagrożenia w domu i na drodze", "words": [{"w": "torch", "pron": "TORCZ", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "latarka", "ph": "Grab the torch", "phpl": "Weź latarkę", "cue": "A small light you hold in your hand.", "cuepl": "Mała lampa, którą trzymasz w ręce.", "photo": "img/emergencies/torch.jpg", "credit": {"author": "KMJ at German Wikipedia", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Flashlight.jpg"}, "opts": ["emergency blanket", "lifebuoy", "warning cone", "torch"]}, {"w": "gas valve", "pron": "GES WELW", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "zawór gazowy (kurek gazu)", "ph": "Turn off the gas valve", "phpl": "Zakręć zawór gazowy", "cue": "It turns the gas on and off.", "cuepl": "Odcina i puszcza gaz.", "photo": "img/emergencies/gas-valve.jpg", "credit": {"author": "Cjp24", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Vanne_pour_coupure_d%27urgence_gaz.jpg"}, "opts": ["emergency blanket", "torch", "warning cone", "gas valve"]}, {"w": "lifebuoy", "pron": "LAJF-boj", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "koło ratunkowe", "ph": "Throw the lifebuoy", "phpl": "Rzuć koło ratunkowe", "cue": "A ring that floats in water.", "cuepl": "Pływające koło do ratowania tonących.", "photo": "img/emergencies/lifebuoy.jpg", "credit": {"author": "Jebulon", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Port_buoy_Rivedoux,_R%C3%A9_island,_Charente-Maritime,_France.jpg"}, "opts": ["warning cone", "emergency blanket", "torch", "lifebuoy"]}, {"w": "warning cone", "pron": "ŁOR-ning KOŁN", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "pachołek drogowy", "ph": "Put out a warning cone", "phpl": "Postaw pachołek", "cue": "An orange cone on the road.", "cuepl": "Pomarańczowy stożek na drodze.", "photo": "img/emergencies/warning-cone.jpg", "credit": {"author": "Filo gèn'", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:C%C3%B4ne_de_signalisation.jpg"}, "opts": ["lifebuoy", "gas valve", "torch", "warning cone"]}, {"w": "emergency blanket", "pron": "i-MER-dżen-si BLEN-kyt", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "folia NRC (koc ratunkowy)", "ph": "Use the emergency blanket", "phpl": "Użyj folii NRC", "cue": "A thin gold and silver sheet. It keeps a person warm.", "cuepl": "Cienka złoto-srebrna folia. Chroni przed wychłodzeniem.", "photo": "img/emergencies/emergency-blanket.jpg", "credit": {"author": "Paul Holloway from Birmingham, United Kingdom", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Abi_in_a_space_blanket_(4746073335).jpg"}, "opts": ["warning cone", "gas valve", "lifebuoy", "emergency blanket"]}], "matchOrder": [1, 4, 0, 3, 2]}]};</script>
+<script>
+(function(){
+var D=window.LESSON_DATA,cur=0;
+function $(s,r){return (r||document).querySelector(s)}function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function pl(t){return '<span class="pl" lang="pl">'+esc(t)+'</span>'}
+function S(){return D.sets[cur]}
+function pic(w,alt){return '<span class="pic"'+(alt?'':' aria-hidden="true"')+'>'+(w.photo?'<img src="'+esc(w.photo)+'" alt="'+esc(alt||"")+'" width="320" height="220" onerror="this.parentNode.classList.add(&quot;nophoto&quot;)"><span class="fb">'+w.ico+'</span>':w.ico)+'</span>'}
+/* ---------- audio ---------- */
+var voices=[];function loadV(){try{voices=window.speechSynthesis.getVoices()||[]}catch(e){}}
+if(window.speechSynthesis){loadV();try{window.speechSynthesis.onvoiceschanged=loadV}catch(e){}}
+function noAudio(){var n=$("#audio-note");if(n)n.hidden=false}
+function speak(text,rate){
+ try{
+  if(!window.speechSynthesis||typeof window.SpeechSynthesisUtterance==="undefined"){noAudio();return false}
+  window.speechSynthesis.cancel();
+  var u=new window.SpeechSynthesisUtterance(text);u.lang="en-GB";u.rate=rate;
+  var v=null;for(var i=0;i<voices.length;i++){if(/^en[-_]GB/i.test(voices[i].lang)){v=voices[i];break}}
+  if(!v)for(var k=0;k<voices.length;k++){if(/^en[-_]US/i.test(voices[k].lang)){v=voices[k];break}}
+  if(!v)for(var m=0;m<voices.length;m++){if(/^en/i.test(voices[m].lang)){v=voices[m];break}}
+  if(v){u.voice=v;u.lang=v.lang}
+  u.onerror=function(){};window.speechSynthesis.speak(u);return true
+ }catch(e){noAudio();return false}
+}
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button[data-say]");if(b){e.stopPropagation();speak(b.getAttribute("data-say"),parseFloat(b.getAttribute("data-rate"))||0.95)}},true);
+function sayBtn(text,rate,label,cls){return '<button type="button" class="audio '+(cls||"")+'" data-say="'+esc(text)+'" data-rate="'+rate+'" aria-label="'+esc(label)+'">'}
+/* ---------- Learn ---------- */
+function renderLearn(){
+ var s=S();$("#set-title").innerHTML="Set "+(cur+1)+" &middot; "+esc(s.name)+' <span class="pl-inline">/ '+esc(s.pl)+"</span>";
+ $("#cards").innerHTML=s.words.map(function(w){
+  return '<article class="card" data-w="'+esc(w.w)+'"><div class="icobox">'+pic(w,w.w)+'</div><div><h3 class="term">'+esc(w.w)+'</h3>'+
+  '<p class="pron pl-inline">wymowa: <b>'+esc(w.pron)+'</b></p>'+
+  '<div class="arow">'+sayBtn(w.w,0.95,"Listen: "+w.w)+'🔊 Listen</button>'+sayBtn(w.w,0.68,"Slow: "+w.w)+'🐢 Slow</button></div>'+
+  '<p class="pl plmain" lang="pl">'+esc(w.pl)+'</p></div>'+
+  '<div class="phrase">'+sayBtn(w.ph,0.9,"Listen to the phrase: "+w.ph,"mini")+'🔊</button><span class="ph">'+esc(w.ph)+'</span></div>'+
+  '<p class="pl phpl" lang="pl">'+esc(w.phpl)+'</p></article>'}).join("");
+}
+/* ---------- Board engine (Match + Phrases) ---------- */
+function Board(o){
+ var b={sel:null,place:[],locked:[],marks:[],shown:false,order:[]};
+ function lab(id){return esc(id)}
+ b.reset=function(){b.sel=null;b.shown=false;b.place=o.slots.map(function(){return null});b.locked=o.slots.map(function(){return false});b.marks=[];b.order=shuffle(o.tiles);o.fb.innerHTML="";o.fb.className="feedback";b.paint()};
+ b.paint=function(){
+  var placed={};b.place.forEach(function(p){if(p!=null)placed[p]=1});
+  var rest=b.order.filter(function(id){return !placed[id]});
+  o.bank.innerHTML='<div class="bank-head">Word bank <span class="pl-inline">/ Bank słów</span></div><div class="bank-words">'+(rest.length?rest.map(function(id){return '<button type="button" class="tile'+(b.sel===id?" sel":"")+'" data-id="'+lab(id)+'">'+lab(id)+'</button>'}).join(""):'<span class="empty-note">All words are placed. Press Check.</span>')+'</div>';
+  $$(".tile",o.bank).forEach(function(t){t.onclick=function(){var id=t.getAttribute("data-id");b.sel=(b.sel===id?null:id);b.clear();b.paint()}});
+  o.slots.forEach(function(s,i){
+   var p=b.place[i];s.slot.innerHTML=p==null?"":'<button type="button" class="chip" data-id="'+lab(p)+'">'+lab(p)+'</button>';
+   var m=b.locked[i]?(b.shown?"shown":"ok"):(b.marks[i]||"");
+   s.host.className=s.cls+(m?" "+m:"");
+  });
+ };
+ b.clear=function(){b.marks=[]};
+ o.slots.forEach(function(s,i){s.host.onclick=function(){
+  if(b.locked[i])return;b.clear();
+  if(b.place[i]!=null){if(b.sel!=null){b.place[i]=b.sel;b.sel=null}else b.place[i]=null}
+  else if(b.sel!=null){b.place[i]=b.sel;b.sel=null}
+  b.paint()}});
+ function say(en,pls,cls){o.fb.className="feedback "+cls;o.fb.innerHTML=esc(en)+pl(pls)}
+ b.check=function(){
+  var n=o.slots.length,right=0,wrong=0,empty=0;b.marks=[];
+  o.slots.forEach(function(s,i){var p=b.place[i];
+   if(b.locked[i]){right++;return}
+   if(p==null){empty++;b.marks[i]="miss"}
+   else if(p===s.ans){right++;b.locked[i]=true}
+   else{wrong++;b.marks[i]="bad";b.place[i]=null}});
+  b.paint();
+  if(right===n)say("All "+n+" correct. Well done!","Wszystkie "+n+" poprawne. Świetnie!","good");
+  else say(right+" of "+n+" correct."+(wrong?" Red: try another word.":"")+(empty?" Amber: still empty.":""),right+" z "+n+" poprawnych."+(wrong?" Czerwone: spróbuj innego słowa.":"")+(empty?" Pomarańczowe: jeszcze puste.":""),right?"warn":"err")};
+ b.showAns=function(){o.slots.forEach(function(s,i){b.place[i]=s.ans;b.locked[i]=true});b.shown=true;b.sel=null;b.marks=[];b.paint();say("Answers shown.","Pokazano odpowiedzi.","warn")};
+ return b;
+}
+var mB,pB;
+function renderMatch(){
+ var s=S(),by={};s.words.forEach(function(w){by[w.w]=w});
+ $("#m-targets").innerHTML=s.matchOrder.map(function(i){var w=s.words[i];return '<div class="tbox" data-t="'+esc(w.w)+'">'+pic(w,"")+'<span class="plterm" lang="pl">'+esc(w.pl)+'</span><span class="tslot"></span></div>'}).join("");
+ var slots=$$("#m-targets .tbox").map(function(h){return {host:h,slot:$(".tslot",h),ans:h.getAttribute("data-t"),cls:"tbox"}});
+ mB=Board({bank:$("#m-bank"),tiles:s.words.map(function(w){return w.w}),slots:slots,fb:$("#m-fb")});mB.reset();
+}
+function renderPhrases(){
+ var s=S();
+ $("#p-sents").innerHTML=s.words.map(function(w){
+  var i=w.ph.toLowerCase().indexOf(w.w.toLowerCase());
+  return '<div class="psent">'+sayBtn(w.ph,0.9,"Listen to the phrase","mini")+'🔊</button><div class="stext">'+esc(w.ph.slice(0,i))+'<span class="slot" data-t="'+esc(w.w)+'"></span>'+esc(w.ph.slice(i+w.w.length))+'</div>'+pl(w.phpl)+'</div>'}).join("");
+ var slots=$$("#p-sents .slot").map(function(h){return {host:h,slot:h,ans:h.getAttribute("data-t"),cls:"slot"}});
+ pB=Board({bank:$("#p-bank"),tiles:s.words.map(function(w){return w.w}),slots:slots,fb:$("#p-fb")});pB.reset();
+}
+/* ---------- Quick check ---------- */
+var qs=[];
+function renderQ(){
+ var s=S();qs=s.words.map(function(w){return {w:w,done:false,tries:0,first:false}});
+ $("#q-list").innerHTML=qs.map(function(q,i){var w=q.w;
+  return '<div class="qcard" data-i="'+i+'"><p class="qcue">'+sayBtn(w.cue,0.9,"Listen to the clue","mini")+'🔊</button><span>'+esc(w.cue)+'</span></p>'+pl(w.cuepl)+
+  '<div class="opts">'+shuffle(w.opts).map(function(o){return '<button type="button" class="opt" data-w="'+esc(o)+'">'+esc(o)+'</button>'}).join("")+'</div><div class="qwhy" aria-live="polite"></div></div>'}).join("");
+ $$("#q-list .qcard").forEach(function(c,i){$$(".opt",c).forEach(function(b){b.onclick=function(){pick(i,b)}})});
+ qScore();
+}
+function qScore(){var n=qs.filter(function(q){return q.first}).length,d=qs.filter(function(q){return q.done}).length;var fb=$("#q-fb");
+ if(d===qs.length){fb.className="feedback "+(n===qs.length?"good":"warn");fb.innerHTML=n+" of "+qs.length+" right on the first try."+pl(n+" z "+qs.length+" za pierwszym razem.")}
+ else{fb.className="feedback";fb.innerHTML=""}}
+function pick(i,b){
+ var q=qs[i],c=$$("#q-list .qcard")[i],why=$(".qwhy",c);if(q.done||b.disabled)return;
+ if(b.getAttribute("data-w")===q.w.w){
+  q.done=true;if(q.tries===0)q.first=true;b.classList.add("ok");c.classList.add("ok");$$(".opt",c).forEach(function(x){x.disabled=true});
+  why.className="qwhy ok";why.innerHTML='Yes! <b>'+esc(q.w.w)+'</b> '+sayBtn(q.w.w,0.95,"Listen: "+q.w.w,"mini")+'🔊</button> '+pl("Dokładnie: "+q.w.pl)
+ }else{q.tries++;b.classList.add("amber");b.disabled=true;why.className="qwhy amber";why.innerHTML="Not quite. Try another word."+pl("Jeszcze nie. Spróbuj innego słowa.")}
+ qScore();
+}
+function qShow(){qs.forEach(function(q,i){var c=$$("#q-list .qcard")[i];if(!q.done){q.done=true;$$(".opt",c).forEach(function(x){x.disabled=true;if(x.getAttribute("data-w")===q.w.w)x.classList.add("shown")});var why=$(".qwhy",c);why.className="qwhy amber";why.innerHTML="Answer: <b>"+esc(q.w.w)+"</b> "+sayBtn(q.w.w,0.95,"Listen","mini")+"🔊</button>"}});
+ var fb=$("#q-fb");fb.className="feedback warn";fb.innerHTML="Answers shown."+pl("Pokazano odpowiedzi.")}
+/* ---------- sheet ---------- */
+function renderSheet(){
+ var h='<tr><th></th><th>English</th><th lang="pl">Polski</th><th class="pl-inline">Wymowa</th></tr>';
+ D.sets.forEach(function(s,i){h+='<tr class="setrow"><td colspan="4">Set '+(i+1)+' &middot; '+esc(s.name)+' <span class="pl-inline">/ '+esc(s.pl)+'</span></td></tr>';
+  s.words.forEach(function(w){h+='<tr><td>'+pic(w,"")+'</td><td class="en">'+esc(w.w)+'</td><td lang="pl"><span class="plterm">'+esc(w.pl)+'</span></td><td class="pl-inline">'+esc(w.pron)+'</td></tr>'})});
+ $("#sheet").innerHTML=h;
+ var cl=[];D.sets.forEach(function(s){s.words.forEach(function(w){if(w.credit)cl.push('<li><b>'+esc(w.w)+'</b>: '+esc(w.credit.author)+', '+esc(w.credit.license)+' (<a href="'+esc(w.credit.url)+'" target="_blank" rel="noopener">Commons</a>)</li>')})});
+ var cd=$("#credits");if(cl.length){$("#credit-list").innerHTML=cl.join("")}else if(cd){cd.hidden=true}}
+/* ---------- sets, tabs, Polish toggle ---------- */
+function setSet(i){cur=i;$$("#set-toggle .set-btn").forEach(function(b){var on=+b.getAttribute("data-set")===i;b.classList.toggle("is-on",on);b.setAttribute("aria-pressed",on?"true":"false")});
+ window.LESSON.vocab=S().words.map(function(w){return{word:w.w,def:w.ph,pl:w.pl}});
+ renderLearn();renderMatch();renderPhrases();renderQ()}
+function tab(n){$$(".tab").forEach(function(t){t.setAttribute("aria-selected",t.getAttribute("data-tab")===n?"true":"false")});$$(".panel").forEach(function(p){p.hidden=(p.id!=="p-"+n)});document.body.classList.remove("show-all");$("#all20").hidden=true;$("#btn-all").setAttribute("aria-pressed","false")}
+$("#set-toggle").insertAdjacentHTML("beforeend",D.sets.map(function(s,i){return '<button type="button" class="set-btn" data-set="'+i+'" aria-pressed="false" aria-label="Set '+(i+1)+': '+esc(s.name)+'">'+(i+1)+' &middot; '+esc(s.name)+'<span class="sub pl-inline">'+esc(s.pl)+'</span></button>'}).join(""));
+$$(".set-btn").forEach(function(b){b.onclick=function(){setSet(+b.getAttribute("data-set"))}});
+$$(".tab").forEach(function(t){t.onclick=function(){tab(t.getAttribute("data-tab"))}});
+$("#btn-all").onclick=function(){var on=!document.body.classList.contains("show-all");document.body.classList.toggle("show-all",on);$("#all20").hidden=!on;this.setAttribute("aria-pressed",on?"true":"false")};
+$("#m-check").onclick=function(){mB.check()};$("#m-show").onclick=function(){mB.showAns()};$("#m-reset").onclick=function(){mB.reset()};
+$("#p-check").onclick=function(){pB.check()};$("#p-show").onclick=function(){pB.showAns()};$("#p-reset").onclick=function(){pB.reset()};
+$("#q-show").onclick=qShow;$("#q-reset").onclick=renderQ;
+function plOn(){return !document.body.classList.contains("esl-pl-off")}
+function paintPl(){var on=plOn();var b=$("#btn-pl-a0");b.setAttribute("aria-pressed",on?"true":"false");$("#pl-state").textContent=on?"ON":"OFF";b.title=on?"Hide Polish help":"Show Polish help"}
+$("#btn-pl-a0").onclick=function(){var want=plOn()?"off":"on";if(window.__eslHelper&&window.__eslHelper.setPolish)window.__eslHelper.setPolish(want);else document.body.classList.toggle("esl-pl-off",want==="off");paintPl()};
+try{new MutationObserver(paintPl).observe(document.body,{attributes:true,attributeFilter:["class"]})}catch(e){}
+window.LESSON={title:D.title,vocab:[]};
+renderSheet();setSet(0);paintPl();
+})();
+</script>
+</body>
+</html>

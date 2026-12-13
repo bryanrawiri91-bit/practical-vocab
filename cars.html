@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Cars — Practical Vocabulary | Practical Vocabulary | CEFR A1–B2</title>
+<style>
+:root{--navy:#1B2A49;--teal:#0E8A6B;--teal-lt:#E6F5F0;--line:#C9D3DF;--muted:#5B6678;--bg:#F6F8FA;--ok:#1E8E4E;--okbg:#E3F5EA;--bad:#C0392B;--badbg:#FBE7E4;--amb:#B7791F;--ambbg:#FFF3D6;--r:12px}
+*{box-sizing:border-box}
+html,body{max-width:100%}
+html{font-size:17px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--navy);background:var(--bg);line-height:1.45}
+.skip{position:absolute;left:-999px}
+.site-header{background:#fff;border-bottom:3px solid var(--teal)}
+.header-inner{max-width:1100px;margin:0 auto;padding:.5rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between}
+.kicker{margin:0;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+h1{margin:0;font-size:1.45rem;line-height:1.2}
+.toolbar{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.level-switch{display:flex;flex-wrap:wrap;gap:.3rem;align-items:center}
+.level-switch-label{font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--muted);margin-right:.2rem}
+.level-btn,.tool{font:inherit;font-size:.85rem;font-weight:700;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:999px;padding:.3rem .75rem;min-height:40px;cursor:pointer}
+.level-btn .depth{font-weight:600;opacity:.9}
+.level-btn.is-on,.level-btn[aria-pressed=true]{background:var(--navy);color:#fff}
+.tool.esl-pl-toggle,#btn-polish-help{background:#fff!important;color:var(--navy)!important;border:2px solid var(--navy)!important}
+.nav{max-width:1100px;margin:0 auto;padding:.35rem 1rem;display:flex;flex-wrap:wrap;gap:.35rem}
+.tab{font:inherit;font-weight:800;font-size:.95rem;padding:.4rem .9rem;min-height:42px;border-radius:10px;border:2px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.tab[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+main{max-width:1100px;margin:0 auto;padding:.4rem 1rem 2rem}
+.panel[hidden]{display:none}
+h2{font-size:1.2rem;margin:.3rem 0 .15rem}
+.lead{margin:.1rem 0 .1rem;font-size:.98rem}
+.pl{display:block;font-style:italic;font-size:.82em;color:var(--muted);font-weight:500;line-height:1.35}
+.lead + .pl{margin-bottom:.45rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill, minmax(260px, 1fr));gap:.6rem;margin-top:.6rem;max-width:100%;box-sizing:border-box}
+.card{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.55rem .7rem;display:grid;grid-template-columns:84px minmax(0,1fr);gap:.1rem .65rem;align-content:start;min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:break-word}
+.card>*{grid-column:2;min-width:0}
+.card .vis{grid-column:1;grid-row:1/span 4;width:84px;height:60px;border-radius:8px;overflow:hidden;align-self:start}
+.card .vis img{width:84px;height:60px;object-fit:cover;border-radius:8px;display:block;background:#EEF2F6}
+.badge{width:84px;height:60px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:2px solid var(--navy);background:#EEF1F6;color:var(--navy);font-weight:800;line-height:1}
+.badge .mono{font-size:1.35rem;letter-spacing:.02em}
+.badge .bl{font-size:.6rem;letter-spacing:.08em;text-transform:uppercase}
+.badge.b-verb{border-color:var(--teal);background:var(--teal-lt);color:var(--teal)}
+.badge.b-adj{border-color:var(--amb);background:var(--ambbg);color:var(--amb)}
+.badge.b-phr{border-color:var(--teal);background:#fff;color:var(--teal);border-style:dashed}
+.pills{display:flex;flex-wrap:wrap;gap:.35rem;margin:.45rem 0 0;align-items:center}
+.pills[hidden]{display:none}
+.pill{font:inherit;font-size:.82rem;font-weight:800;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:999px;padding:.2rem .75rem;min-height:36px;cursor:pointer}
+.pill[aria-pressed=true]{background:var(--navy);color:#fff}
+.pills-label{font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--muted);margin-right:.15rem}
+.card .w{font-weight:800;font-size:1.05rem}
+.card .pos{font-size:.7rem;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.04em;margin-left:.35rem}
+.card .df{font-size:.9rem}
+.card .ex{font-size:.86rem;color:var(--muted);font-style:italic}
+.card .pl{grid-column:2}
+.bank{position:sticky;top:0;z-index:5;background:var(--bg);padding:.4rem 0 .5rem;border-bottom:1px solid var(--line);margin-top:.4rem}
+.bank-head{font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.bank-words{display:flex;flex-wrap:wrap;gap:.4rem;min-height:44px}
+.tile,.chip{font:inherit;font-weight:700;font-size:.95rem;min-height:40px;padding:.3rem .8rem;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer;max-width:100%;white-space:normal;text-align:center}
+.tile.sel{outline:3px solid var(--teal);outline-offset:1px;background:var(--teal-lt)}
+.chip{background:var(--navy);color:#fff;min-height:34px;padding:.15rem .7rem}
+.chip.ok{background:var(--ok);border-color:var(--ok)}.chip.bad{background:var(--bad);border-color:var(--bad)}.chip.shown{background:var(--teal);border-color:var(--teal)}
+.empty-note{font-size:.88rem;color:var(--muted);align-self:center}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:.5rem;margin-top:.6rem;max-width:100%}
+.tbox{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.45rem .6rem;display:grid;grid-template-columns:minmax(7.5rem,max-content) minmax(0,1fr);gap:.6rem;align-items:center;cursor:pointer;min-width:0;overflow-wrap:break-word}
+.tbox .tslot{min-height:40px;border:2px dashed var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;padding:.1rem}
+.tbox.ok{border-color:var(--ok);background:var(--okbg)}.tbox.bad{border-color:var(--bad);background:var(--badbg)}.tbox.miss{border-color:var(--amb);background:var(--ambbg)}
+.tbox .tb{font-size:.92rem}.tbox .hint{font-size:.8rem;color:var(--muted);font-style:italic}
+.coll .tb strong{font-size:1rem}
+.sent{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.5rem .7rem;margin:.45rem 0;font-size:1.02rem;line-height:2.3}
+.slot{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;min-width:7rem;min-height:38px;border:2px dashed var(--navy);border-radius:10px;margin:0 .15rem;padding:.05rem .2rem;background:#fff;cursor:pointer}
+.slot.ok{border-style:solid;border-color:var(--ok);background:var(--okbg)}
+.row{display:flex;flex-wrap:wrap;gap:.45rem;margin:.7rem 0 .2rem}
+.btn{font:inherit;font-weight:800;font-size:.95rem;min-height:44px;padding:.35rem 1.1rem;border-radius:10px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
+.btn-gold{background:#F2B544;border-color:#F2B544;color:var(--navy)}.btn-ghost{background:#fff;color:var(--navy)}
+.feedback{min-height:1.4rem;font-weight:700;margin:.2rem 0}
+.feedback.good{color:var(--ok)}.feedback.warn{color:var(--amb)}.feedback.err{color:var(--bad)}
+.qcard{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.55rem .75rem;margin:.55rem 0}
+.qcard.ok{border-color:var(--ok);background:var(--okbg)}.qcard.bad{border-color:var(--bad);background:var(--badbg)}.qcard.miss{border-color:var(--amb);background:var(--ambbg)}
+.qtag{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--teal)}
+.qtext{font-weight:700;margin:.1rem 0 .3rem}
+.opts{display:flex;flex-direction:column;gap:.3rem}
+.opt{font:inherit;text-align:left;min-height:42px;padding:.3rem .75rem;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.opt[aria-checked=true]{background:var(--navy);color:#fff}
+.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.opt.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+.why{font-size:.88rem;margin-top:.3rem;color:var(--navy)}
+.statement{font-size:1.1rem;font-weight:700;margin:.2rem 0}
+.oline{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0}
+.op-btn{font:inherit;font-weight:700;font-size:.88rem;min-height:42px;padding:.3rem .8rem;border-radius:999px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.op-btn[aria-checked=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+footer{max-width:1100px;margin:0 auto;padding:.5rem 1rem 1.5rem;font-size:.8rem;color:var(--muted);overflow-wrap:break-word}
+footer details{margin-top:.3rem}footer summary{cursor:pointer;font-weight:700}footer ul{margin:.3rem 0;padding-left:1.1rem}footer a{color:var(--muted)}
+.qg-bar{display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;margin:.45rem 0 .2rem}
+.qg-stats{display:flex;flex-wrap:wrap;gap:.35rem;margin-left:auto}
+.qg-stat{background:#fff;border:2px solid var(--line);border-radius:999px;padding:.15rem .7rem;font-size:.85rem;font-weight:800;white-space:nowrap}
+.qg-stat b{font-variant-numeric:tabular-nums}
+.qg-stat.low{border-color:var(--bad);color:var(--bad);background:var(--badbg)}
+.qg-note{font-size:.88rem;font-weight:700;color:var(--amb);margin:.2rem 0}
+.qg-note:empty{display:none}
+.qg-card{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.7rem .9rem;margin-top:.45rem;display:flex;flex-direction:column;align-items:center;gap:.45rem;text-align:center;max-width:100%;overflow-wrap:break-word}
+.qg-q{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--teal)}
+.qg-img{max-width:100%;width:auto;height:min(34vh,260px);object-fit:contain;border-radius:10px;border:1px solid var(--line);background:#EEF2F6;display:block}
+.qg-def{font-size:1.25rem;font-weight:700;max-width:780px}
+.qg-hint{font-size:1.05rem;font-weight:800;color:var(--amb)}
+.qg-hint .pl{display:inline;font-size:1em;color:var(--amb)}
+.qg-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem;width:100%;max-width:780px}
+.qg-opt{font:inherit;font-weight:800;font-size:1.05rem;min-height:48px;padding:.35rem .7rem;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer;overflow-wrap:anywhere}
+.qg-opt:disabled{cursor:default}
+.qg-opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}.qg-opt.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+.qg-end{font-size:1.15rem;font-weight:800}
+.qg-miss{font-size:.92rem;color:var(--muted);max-width:780px}
+.row[hidden],.qg-card [hidden]{display:none}
+@media(max-width:640px){.qg-opts{grid-template-columns:1fr}.qg-stats{margin-left:0}}
+@media(max-width:640px){.tgrid{grid-template-columns:1fr}.tbox{grid-template-columns:1fr}h1{font-size:1.2rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+ <div class="header-text"><p class="kicker">CEFR A1&ndash;B2 &nbsp;&middot;&nbsp; Practical Vocabulary</p><h1>Cars — Practical Vocabulary</h1></div>
+ <div class="toolbar">
+  <div class="level-switch" id="level-toggle" role="group" aria-label="Level for the vocabulary and questions">
+   <span class="level-switch-label">Level</span>
+   <button type="button" class="level-btn" data-level="a1" aria-pressed="false" aria-label="Level A1 · Basics">A1<span class="depth"> · Basics</span></button>
+   <button type="button" class="level-btn is-on" data-level="a2" aria-pressed="true" aria-label="Level A2 · Everyday">A2<span class="depth"> · Everyday</span></button>
+   <button type="button" class="level-btn" data-level="b1" aria-pressed="false" aria-label="Level B1 · Practical">B1<span class="depth"> · Practical</span></button>
+   <button type="button" class="level-btn" data-level="b2" aria-pressed="false" aria-label="Level B2 · Deep dive">B2<span class="depth"> · Deep dive</span></button>
+  </div>
+ </div></div>
+ <nav class="nav" role="tablist" aria-label="Lesson sections">
+  <button type="button" class="tab" role="tab" data-tab="words" aria-selected="true">Words</button>
+  <button type="button" class="tab" role="tab" data-tab="match" aria-selected="false">Match</button>
+  <button type="button" class="tab" role="tab" data-tab="coll" aria-selected="false">Collocations</button>
+  <button type="button" class="tab" role="tab" data-tab="ctx" aria-selected="false">In context</button>
+  <button type="button" class="tab" role="tab" data-tab="use" aria-selected="false">Use it</button>
+  <button type="button" class="tab" role="tab" data-tab="game" aria-selected="false">Quick Game</button>
+ </nav>
+</header>
+<main id="main">
+ <section class="panel" id="p-words" role="tabpanel">
+  <h2>Word bank <span id="n-words"></span></h2>
+  <p class="lead">Learn the words first. Choose your level at the top.</p>
+  <p class="pl" lang="pl">Najpierw poznaj słówka. Poziom wybierasz u góry strony.</p>
+  <div class="pills" id="w-pills" role="group" aria-label="Show words"></div>
+  <div class="grid" id="cards"></div>
+ </section>
+ <section class="panel" id="p-match" role="tabpanel" hidden>
+  <h2>Word &harr; meaning</h2>
+  <p class="lead">Click a word in the word bank, then click its meaning. Click a chip to put it back. Then press <strong>Check</strong>.</p>
+  <p class="pl" lang="pl">Kliknij słówko, a potem jego znaczenie. Kliknij „chip”, żeby go cofnąć. Na końcu naciśnij Check.</p>
+  <div class="pills" id="m-rounds" role="group" aria-label="Match round"></div>
+  <div class="bank" id="m-bank"></div><div class="tgrid" id="m-targets"></div>
+  <div class="row"><button type="button" class="btn" id="m-check">Check</button><button type="button" class="btn btn-gold" id="m-show">Show answers</button><button type="button" class="btn btn-ghost" id="m-reset">Try again</button></div>
+  <p class="pl" lang="pl">Check — sprawdź. Show answers — pokaż odpowiedzi. Try again — spróbuj jeszcze raz.</p>
+  <div class="feedback" id="m-fb" aria-live="polite"></div>
+ </section>
+ <section class="panel" id="p-coll" role="tabpanel" hidden>
+  <h2>Collocation builder</h2>
+  <p class="lead">Which verb goes with each phrase? Click a verb, then click the phrase it belongs with.</p>
+  <p class="pl" lang="pl">Który czasownik pasuje do każdego wyrażenia? Kliknij czasownik, a potem wyrażenie. Te połączenia słów są naturalne po angielsku.</p>
+  <div class="bank" id="c-bank"></div><div class="tgrid coll" id="c-targets"></div>
+  <div class="row"><button type="button" class="btn" id="c-check">Check</button><button type="button" class="btn btn-gold" id="c-show">Show answers</button><button type="button" class="btn btn-ghost" id="c-reset">Try again</button></div>
+  <div class="feedback" id="c-fb" aria-live="polite"></div>
+ </section>
+ <section class="panel" id="p-ctx" role="tabpanel" hidden>
+  <h2>In context</h2>
+  <p class="lead">Fill each gap with the right word from the word bank. Correct answers stay green. Wrong ones go back.</p>
+  <p class="pl" lang="pl">Uzupełnij każdą lukę właściwym słówkiem z banku. Dobre odpowiedzi zostają zielone, a złe wracają do banku.</p>
+  <div class="bank" id="g-bank"></div><div id="g-sents"></div>
+  <div class="row"><button type="button" class="btn" id="g-check">Check</button><button type="button" class="btn btn-gold" id="g-show">Show answers</button><button type="button" class="btn btn-ghost" id="g-reset">Try again</button></div>
+  <div class="feedback" id="g-fb" aria-live="polite"></div>
+ </section>
+ <section class="panel" id="p-use" role="tabpanel" hidden>
+  <h2>Use it</h2>
+  <p class="lead">Choose the best answer. The questions go from quick checks to real situations.</p>
+  <p class="pl" lang="pl">Wybierz najlepszą odpowiedź. Pytania idą od prostych do prawdziwych sytuacji.</p>
+  <div id="q-list"></div>
+  <div class="row"><button type="button" class="btn" id="q-check">Check</button><button type="button" class="btn btn-gold" id="q-show">Show answers</button><button type="button" class="btn btn-ghost" id="q-reset">Try again</button></div>
+  <div class="feedback" id="q-fb" aria-live="polite"></div>
+  <h2 style="margin-top:1rem">What do you think?</h2>
+  <p class="lead">There is no right or wrong answer. Choose the point that matches your opinion.</p>
+  <p class="pl" lang="pl">Nie ma dobrej ani złej odpowiedzi. Wybierz punkt, który pasuje do twojej opinii.</p>
+  <p class="statement">&ldquo;Every driver should know how to check the oil, the tyres and the lights.&rdquo;</p><p class="pl" lang="pl">&bdquo;Każdy kierowca powinien umieć sprawdzić olej, opony i światła.&rdquo;</p>
+  <div class="oline" id="opinion" role="radiogroup" aria-label="Your opinion">
+   <button type="button" class="op-btn" role="radio" aria-checked="false" data-v="0">Strongly disagree</button>
+   <button type="button" class="op-btn" role="radio" aria-checked="false" data-v="1">Disagree</button>
+   <button type="button" class="op-btn" role="radio" aria-checked="false" data-v="2">Not sure</button>
+   <button type="button" class="op-btn" role="radio" aria-checked="false" data-v="3">Agree</button>
+   <button type="button" class="op-btn" role="radio" aria-checked="false" data-v="4">Strongly agree</button>
+  </div>
+ </section>
+ <section class="panel" id="p-game" role="tabpanel" hidden>
+  <h2>Quick Game <span id="qg-n"></span></h2>
+  <p class="lead">A fast review of this level's words. Choose the right word. Correct answers move on by themselves.</p>
+  <p class="pl" lang="pl">Szybka powtórka słówek z tego poziomu. Wybierz właściwe słowo. Po dobrej odpowiedzi gra sama przechodzi dalej.</p>
+  <div class="qg-bar">
+   <div class="pills" id="qg-mode" role="group" aria-label="Game"><span class="pills-label">Game</span><button type="button" class="pill" data-v="pic" aria-pressed="true">Picture Quiz</button><button type="button" class="pill" data-v="def" aria-pressed="false">Definition Sprint</button></div>
+   <div class="pills" id="qg-time" role="group" aria-label="Timer"><span class="pills-label">Timer</span><button type="button" class="pill" data-v="0" aria-pressed="true">Untimed</button><button type="button" class="pill" data-v="60" aria-pressed="false">60s Sprint</button></div>
+   <div class="qg-stats"><span class="qg-stat">Question <b id="qg-pos">1/20</b></span><span class="qg-stat">Score <b id="qg-score">0</b></span><span class="qg-stat">Streak <b id="qg-streak">0</b></span><span class="qg-stat" id="qg-clock" hidden>Time <b id="qg-left">60</b>s</span></div>
+  </div>
+  <p class="qg-note" id="qg-note" aria-live="polite"></p>
+  <div class="qg-card" id="qg-card"></div>
+  <div class="feedback" id="qg-fb" aria-live="polite"></div>
+  <div class="row" id="qg-play"><button type="button" class="btn btn-gold" id="qg-hint">Hint</button><button type="button" class="btn" id="qg-next">Next</button><button type="button" class="btn btn-ghost" id="qg-again">Play again</button></div>
+  <div class="row" id="qg-endrow" hidden><button type="button" class="btn" id="qg-again2">Play again</button><button type="button" class="btn btn-gold" id="qg-review">Review mistakes</button></div>
+  <p class="pl" lang="pl">Hint — podpowiedź (kosztuje punkt). Next — dalej. Play again — zagraj jeszcze raz. Review mistakes — powtórz błędy.</p>
+ </section>
+</main>
+<footer><p>Original practical vocabulary lesson written for classroom use in iSpeak Pro. Definitions and examples are original; no article text is copied. Polish glosses give the meaning in context, not word for word.</p>
+<details id="credits" hidden><summary>Photo credits (Wikimedia Commons)</summary><ul id="credit-list"></ul></details></footer>
+
+<script>window.LESSON_DATA={"title": "Cars — Practical Vocabulary", "words": {"a1": [{"w": "car", "pos": "noun", "df": "a vehicle with four wheels that you drive", "ex": "We go to work by car.", "pl": "samochód", "img": "img/cars/pv-car.jpg"}, {"w": "key", "pos": "noun", "df": "a small metal thing that opens and starts the car", "ex": "I have the car key in my bag.", "pl": "kluczyk (do samochodu)", "img": "img/cars/pv-key.jpg"}, {"w": "door", "pos": "noun", "df": "the part you open to get into the car", "ex": "Close the door, please.", "pl": "drzwi (samochodu)"}, {"w": "wheel", "pos": "noun", "df": "the round part that turns on the road", "ex": "The car has four wheels.", "pl": "koło", "img": "img/cars/pv-wheel.jpg"}, {"w": "tyre", "pos": "noun", "df": "the rubber part on the outside of a wheel", "ex": "The front tyre is flat.", "pl": "opona", "img": "img/cars/pv-tyre.jpg"}, {"w": "seat belt", "pos": "noun", "df": "the belt you wear in the car to stay safe", "ex": "Fasten your seat belt.", "pl": "pas bezpieczeństwa", "img": "img/driving/seatbelt.jpg"}, {"w": "engine", "pos": "noun", "df": "the part that makes the car go", "ex": "The engine is very loud.", "pl": "silnik", "img": "img/cars/pv-engine.jpg"}, {"w": "petrol", "pos": "noun", "df": "the liquid fuel that many cars use", "ex": "We need petrol before the trip.", "pl": "benzyna", "img": "img/cars/pv-petrol.jpg"}, {"w": "window", "pos": "noun", "df": "a glass part in the car door that you can open", "ex": "Open the window, it is hot.", "pl": "szyba (okno w samochodzie)", "img": "img/cars/pv-window.jpg"}, {"w": "seat", "pos": "noun", "df": "the place where you sit in the car", "ex": "Children sit in the back seat.", "pl": "siedzenie, fotel", "img": "img/cars/pv-seat.jpg"}, {"w": "mirror", "pos": "noun", "df": "a glass that shows you the cars behind you", "ex": "Look in the mirror before you go.", "pl": "lusterko", "img": "img/driving/rear-view-mirror.jpg"}, {"w": "lights", "pos": "noun", "df": "the lamps on a car that help you see and be seen", "ex": "Turn on the lights at night.", "pl": "światła", "img": "img/cars/pv-lights.jpg"}, {"w": "driver", "pos": "noun", "df": "the person who drives the car", "ex": "The driver must not drink alcohol.", "pl": "kierowca", "img": "img/cars/pv-driver.jpg"}, {"w": "passenger", "pos": "noun", "df": "a person in the car who is not driving", "ex": "The passenger sits next to the driver.", "pl": "pasażer"}, {"w": "garage", "pos": "noun", "df": "a building for a car, or a place where people repair cars", "ex": "My car is at the garage today.", "pl": "garaż / warsztat samochodowy"}, {"w": "road", "pos": "noun", "df": "the hard way where cars drive", "ex": "This road is very busy.", "pl": "droga, ulica", "img": "img/cars/pv-road.jpg"}, {"w": "steering wheel", "pos": "noun", "df": "the round thing you turn to make the car go left or right", "ex": "Hold the steering wheel with two hands.", "pl": "kierownica", "img": "img/driving/steering-wheel.jpg"}, {"w": "spare wheel", "pos": "noun", "df": "an extra wheel you keep in the car", "ex": "The spare wheel is under the floor at the back.", "pl": "koło zapasowe", "img": "img/cars/spare-wheel.jpg"}, {"w": "drive", "pos": "verb", "df": "to make a car move and control it", "ex": "I drive to work every day.", "pl": "prowadzić samochód, jechać autem"}, {"w": "stop", "pos": "verb", "df": "to make the car not move", "ex": "Stop at the red light.", "pl": "zatrzymać się", "img": "img/cars/pv-stop.jpg"}], "a2": [{"w": "bonnet", "pos": "noun", "df": "the cover at the front of the car, over the engine", "ex": "Open the bonnet to check the oil.", "pl": "maska (silnika)", "img": "img/cars/pv-bonnet.jpg"}, {"w": "boot", "pos": "noun", "df": "the space at the back of the car for bags", "ex": "Put the shopping in the boot.", "pl": "bagażnik", "img": "img/cars/pv-boot.jpg"}, {"w": "brake", "pos": "noun", "df": "the part you press with your foot to slow down or stop", "ex": "Press the brake slowly.", "pl": "hamulec", "img": "img/cars/pv-brake.jpg"}, {"w": "headlight", "pos": "noun", "df": "a strong light at the front of the car", "ex": "The left headlight is broken.", "pl": "reflektor (przedni)", "img": "img/cars/pv-headlight.jpg"}, {"w": "windscreen", "pos": "noun", "df": "the big glass window at the front of the car", "ex": "The windscreen is dirty.", "pl": "szyba przednia", "img": "img/cars/pv-windscreen.jpg"}, {"w": "wiper", "pos": "noun", "df": "an arm that moves on the windscreen to clean off rain", "ex": "The right wiper leaves lines on the glass.", "pl": "wycieraczka (szyby)", "img": "img/driving/windscreen-wiper.jpg"}, {"w": "dashboard", "pos": "noun", "df": "the panel in front of the driver with lights and dials", "ex": "A red light is on the dashboard.", "pl": "deska rozdzielcza", "img": "img/cars/pv-dashboard.jpg"}, {"w": "indicator", "pos": "noun", "df": "a light that flashes to show you will turn", "ex": "Use the indicator before you turn.", "pl": "kierunkowskaz"}, {"w": "horn", "pos": "noun", "df": "the button that makes a loud warning sound", "ex": "Press the horn only if you must.", "pl": "klakson", "img": "img/cars/pv-horn.jpg"}, {"w": "fill up", "pos": "phrasal verb", "df": "to put fuel in the car until the tank is full", "ex": "We fill up on Fridays.", "pl": "zatankować do pełna", "img": "img/cars/pv-fill-up.jpg"}, {"w": "handbrake", "pos": "noun", "df": "a lever or button that holds the car still when you park", "ex": "Put the handbrake on when you park on a hill.", "pl": "hamulec ręczny", "img": "img/driving/handbrake.jpg"}, {"w": "gearstick", "pos": "noun", "df": "the stick you move to change gear", "ex": "Move the gearstick into first gear.", "pl": "drążek zmiany biegów (lewarek)", "img": "img/driving/gearstick.jpg"}, {"w": "wing mirror", "pos": "noun", "df": "a mirror on the outside of the car door", "ex": "Check the wing mirror before you change lanes.", "pl": "lusterko boczne", "img": "img/driving/wing-mirror.jpg"}, {"w": "speedometer", "pos": "noun", "df": "the dial that shows how fast you are going", "ex": "Look at the speedometer when you drive in town.", "pl": "prędkościomierz", "img": "img/driving/speedometer.jpg"}, {"w": "fuel gauge", "pos": "noun", "df": "the dial that shows how much fuel is in the tank", "ex": "The fuel gauge is nearly on empty.", "pl": "wskaźnik poziomu paliwa", "img": "img/driving/fuel-gauge.jpg"}, {"w": "number plate", "pos": "noun", "df": "the sign with letters and numbers on the front and back of a car", "ex": "Keep the number plate clean.", "pl": "tablica rejestracyjna", "img": "img/cars/pv-number-plate.jpg"}, {"w": "petrol station", "pos": "noun", "df": "a place where you buy fuel for your car", "ex": "There is a petrol station on the left.", "pl": "stacja benzynowa", "img": "img/cars/pv-petrol-station.jpg"}, {"w": "hazard lights", "pos": "noun", "df": "all the indicators flashing together to warn other drivers", "ex": "Switch on your hazard lights if you stop on the road.", "pl": "światła awaryjne", "img": "img/driving/hazard-lights.jpg"}, {"w": "diesel", "pos": "noun", "df": "a heavier fuel that some cars use instead of petrol", "ex": "Never put petrol in a diesel car.", "pl": "olej napędowy (diesel)", "img": "img/cars/pv-diesel.jpg"}, {"w": "reverse", "pos": "verb", "df": "to drive backwards", "ex": "Look behind you when you reverse.", "pl": "cofać (samochodem)"}], "b1": [{"w": "dipstick", "pos": "noun", "df": "a thin metal stick for checking how much oil is in the engine", "ex": "Pull out the dipstick and wipe it first.", "pl": "miarka (bagnet) do oleju", "img": "img/cars/dipstick.jpg"}, {"w": "coolant", "pos": "noun", "df": "the liquid that stops the engine getting too hot", "ex": "The coolant is low.", "pl": "płyn chłodniczy"}, {"w": "battery", "pos": "noun", "df": "the box that stores electricity to start the car", "ex": "The battery is flat.", "pl": "akumulator", "img": "img/cars/flat-battery.jpg"}, {"w": "tyre pressure", "pos": "noun", "df": "the amount of air inside a tyre", "ex": "Check the tyre pressure when the tyres are cold.", "pl": "ciśnienie w oponach", "img": "img/cars/pv-tyre-pressure.jpg"}, {"w": "warning light", "pos": "noun", "df": "a light on the dashboard that shows a problem", "ex": "The oil warning light came on.", "pl": "kontrolka ostrzegawcza", "img": "img/cars/pv-warning-light.jpg"}, {"w": "flat tyre", "pos": "noun", "df": "a tyre with no air in it", "ex": "We got a flat tyre on the motorway.", "pl": "przebita opona (guma)", "img": "img/cars/pv-flat-tyre.jpg"}, {"w": "jack", "pos": "noun", "df": "a tool that lifts the car so you can change a wheel", "ex": "Put the jack on the strong part of the car.", "pl": "lewarek (podnośnik)", "img": "img/cars/jack.jpg"}, {"w": "top up", "pos": "phrasal verb", "df": "to add a little more liquid until the level is right", "ex": "Top up the coolant if it is low.", "pl": "dolać (do właściwego poziomu)"}, {"w": "jump leads", "pos": "noun", "df": "thick cables that carry power from one battery to another", "ex": "We used jump leads to start the car.", "pl": "kable rozruchowe", "img": "img/workshop/jump-leads.jpg"}, {"w": "service", "pos": "noun", "df": "regular checks and repairs to keep a car safe", "ex": "The car has a service every year.", "pl": "przegląd serwisowy", "img": "img/cars/pv-service.jpg"}, {"w": "breakdown", "pos": "noun", "df": "when a car stops working and cannot move", "ex": "We had a breakdown on the motorway.", "pl": "awaria (samochodu)"}, {"w": "tow", "pos": "verb", "df": "to pull a car that cannot move using another vehicle", "ex": "The garage will tow the car away.", "pl": "holować", "img": "img/cars/pv-tow.jpg"}, {"w": "oil filter", "pos": "noun", "df": "a part that cleans the engine oil as it goes round", "ex": "Change the oil filter when you change the oil.", "pl": "filtr oleju", "img": "img/cars/oil-filter.jpg"}, {"w": "brake fluid", "pos": "noun", "df": "the liquid that makes the brakes work when you press the pedal", "ex": "Check the brake fluid level under the bonnet.", "pl": "płyn hamulcowy", "img": "img/cars/pv-brake-fluid.jpg"}, {"w": "screenwash", "pos": "noun", "df": "the liquid that cleans the windscreen with the wipers", "ex": "Use screenwash that will not freeze in winter.", "pl": "płyn do spryskiwaczy", "img": "img/cars/pv-screenwash.jpg"}, {"w": "warning triangle", "pos": "noun", "df": "a red triangle you put on the road behind a car that has stopped", "ex": "Put the warning triangle behind the car.", "pl": "trójkąt ostrzegawczy", "img": "img/driving/warning-triangle.jpg"}, {"w": "wheel brace", "pos": "noun", "df": "a metal tool for loosening and tightening wheel nuts", "ex": "Loosen the nuts with the wheel brace before you lift the car.", "pl": "klucz do kół", "img": "img/cars/pv-wheel-brace.jpg"}, {"w": "oil leak", "pos": "noun", "df": "oil dripping out of the engine through a hole or a bad seal", "ex": "There is a dark patch under the car, so it may be an oil leak.", "pl": "wyciek oleju", "img": "img/cars/oil-leak.jpg"}, {"w": "socket wrench", "pos": "noun", "df": "a tool with round heads that fit over nuts so you can turn them quickly", "ex": "A socket wrench makes the job quicker.", "pl": "klucz nasadowy (grzechotka)", "img": "img/cars/socket-wrench.jpg"}, {"w": "technical inspection", "pos": "noun", "df": "an official check that a car is safe to use on the road", "ex": "In Poland, a car over five years old needs a technical inspection every year.", "pl": "przegląd techniczny (badanie techniczne)"}], "b2": [{"w": "clutch", "pos": "noun", "df": "the pedal that lets you change gear in a manual car", "ex": "Press the clutch before you change gear.", "pl": "sprzęgło", "img": "img/cars/clutch.jpg"}, {"w": "gearbox", "pos": "noun", "df": "the part that sends power to the wheels and changes gears", "ex": "The gearbox is noisy in third gear.", "pl": "skrzynia biegów", "img": "img/cars/gearbox.jpg"}, {"w": "exhaust", "pos": "noun", "df": "the pipe that carries waste gases out of the car", "ex": "The exhaust is loud, so it may have a hole.", "pl": "układ wydechowy", "img": "img/cars/pv-exhaust.jpg"}, {"w": "spark plug", "pos": "noun", "df": "a small part that lights the fuel in a petrol engine", "ex": "Old spark plugs can cause rough starting.", "pl": "świeca zapłonowa", "img": "img/cars/spark-plug.jpg"}, {"w": "brake pads", "pos": "noun", "df": "the parts that press on the brake disc to slow the wheel", "ex": "The brake pads are worn and need replacing.", "pl": "klocki hamulcowe", "img": "img/cars/brake-pad.jpg"}, {"w": "tread", "pos": "noun", "df": "the pattern of grooves on a tyre that grips the road", "ex": "The legal minimum tread depth is 1.6 mm in the UK and in Poland.", "pl": "bieżnik", "img": "img/cars/tyre-tread.jpg"}, {"w": "wheel nut", "pos": "noun", "df": "a nut that holds the wheel on the car", "ex": "Tighten the wheel nuts in a star pattern.", "pl": "nakrętka koła", "img": "img/cars/wheel-nut.jpg"}, {"w": "alternator", "pos": "noun", "df": "the part that makes electricity while the engine runs", "ex": "A bad alternator leaves the battery flat.", "pl": "alternator", "img": "img/cars/alternator.jpg"}, {"w": "timing belt", "pos": "noun", "df": "a rubber belt that keeps the engine parts moving at the right time", "ex": "Replace the timing belt at the interval in the manual.", "pl": "pasek rozrządu", "img": "img/cars/timing-belt.jpg"}, {"w": "suspension", "pos": "noun", "df": "the springs and shock absorbers that make the ride smooth", "ex": "The car bounces because the suspension is worn.", "pl": "zawieszenie"}, {"w": "radiator", "pos": "noun", "df": "the part that cools the liquid from the engine", "ex": "There is a leak from the radiator.", "pl": "chłodnica", "img": "img/cars/radiator.jpg"}, {"w": "diagnose", "pos": "verb", "df": "to find the cause of a fault by testing and checking", "ex": "The garage will diagnose the fault with a scanner.", "pl": "zdiagnozować (ustalić przyczynę usterki)"}, {"w": "estimate", "pos": "noun", "df": "a price given in writing before the work is done", "ex": "Ask for a written estimate before you agree.", "pl": "kosztorys, wycena"}, {"w": "recall", "pos": "noun", "df": "when a maker asks owners to bring cars back to fix a safety fault", "ex": "The maker issued a recall for faulty airbags.", "pl": "akcja serwisowa producenta (wezwanie do naprawy)"}, {"w": "brake disc", "pos": "noun", "df": "the metal disc on the wheel that the brake pads squeeze", "ex": "The brake discs are scored and need replacing.", "pl": "tarcza hamulcowa", "img": "img/cars/brake-disc.jpg"}, {"w": "shock absorber", "pos": "noun", "df": "a part of the suspension that stops the car bouncing after a bump", "ex": "A leaking shock absorber makes the car unstable on bends.", "pl": "amortyzator", "img": "img/cars/pv-shock-absorber.jpg"}, {"w": "catalytic converter", "pos": "noun", "df": "a part of the exhaust that makes waste gases less harmful", "ex": "A failed catalytic converter can mean the car fails its inspection.", "pl": "katalizator", "img": "img/cars/pv-catalytic-converter.jpg"}, {"w": "axle stand", "pos": "noun", "df": "a strong metal stand that holds a lifted car safely", "ex": "Never work under a car on a jack alone; use axle stands.", "pl": "stojak warsztatowy (kobyłka)", "img": "img/workshop/axle-stand.jpg"}, {"w": "warranty", "pos": "noun", "df": "a written promise that faults will be fixed free for a set time", "ex": "The repair is covered by a 12-month warranty.", "pl": "gwarancja"}, {"w": "misfire", "pos": "verb", "df": "(of an engine) to fail to burn the fuel properly in one cylinder", "ex": "The engine misfires and shakes when it is cold.", "pl": "nierówno pracować (gubić zapłon)"}]}, "coll": {"a1": [{"v": "start", "rest": "the engine", "hint": "turn the key", "pl": "uruchomić silnik"}, {"v": "fasten", "rest": "your seat belt", "hint": "click it in", "pl": "zapiąć pasy"}, {"v": "lock", "rest": "the car", "hint": "so nobody can get in", "pl": "zamknąć samochód"}, {"v": "open", "rest": "the door", "hint": "to get in", "pl": "otworzyć drzwi"}, {"v": "fill", "rest": "the tank with petrol", "hint": "put fuel in the car", "pl": "zatankować (do pełna)"}, {"v": "park", "rest": "the car", "hint": "stop and leave it", "pl": "zaparkować samochód"}], "a2": [{"v": "check", "rest": "the tyres", "hint": "look at them before you drive", "pl": "sprawdzić opony"}, {"v": "switch on", "rest": "the headlights", "hint": "so other drivers can see you", "pl": "włączyć światła"}, {"v": "press", "rest": "the brake", "hint": "to slow down or stop", "pl": "nacisnąć hamulec"}, {"v": "open", "rest": "the bonnet", "hint": "to see the engine", "pl": "otworzyć maskę"}, {"v": "clean", "rest": "the windscreen", "hint": "take off the dirt", "pl": "umyć szybę przednią"}, {"v": "put", "rest": "the shopping in the boot", "hint": "keep it safe at the back", "pl": "włożyć zakupy do bagażnika"}], "b1": [{"v": "check", "rest": "the oil level", "hint": "use the dipstick", "pl": "sprawdzić poziom oleju"}, {"v": "top up", "rest": "the coolant", "hint": "add more when it is low", "pl": "dolać płynu chłodniczego"}, {"v": "jump-start", "rest": "a flat battery", "hint": "use jump leads from another car", "pl": "uruchomić auto z kabli (z cudzego akumulatora)"}, {"v": "inflate", "rest": "a tyre", "hint": "put air in it", "pl": "napompować oponę"}, {"v": "change", "rest": "a flat tyre", "hint": "put on the spare wheel", "pl": "zmienić przebitą oponę (koło)"}, {"v": "call", "rest": "a breakdown service", "hint": "ask for help on the road", "pl": "wezwać pomoc drogową"}, {"v": "book", "rest": "a service", "hint": "reserve a time at the garage", "pl": "umówić się na przegląd"}], "b2": [{"v": "press", "rest": "the clutch", "hint": "before you change gear", "pl": "wcisnąć sprzęgło"}, {"v": "tighten", "rest": "the wheel nuts", "hint": "in a star pattern to the right strength", "pl": "dokręcić nakrętki kół"}, {"v": "bleed", "rest": "the brakes", "hint": "remove air from the brake fluid", "pl": "odpowietrzyć hamulce"}, {"v": "diagnose", "rest": "a fault", "hint": "find the cause with a scanner", "pl": "zdiagnozować usterkę"}, {"v": "replace", "rest": "the timing belt", "hint": "fit a new one at the right interval", "pl": "wymienić pasek rozrządu"}, {"v": "request", "rest": "a written estimate", "hint": "ask for the price before work starts", "pl": "poprosić o pisemny kosztorys"}, {"v": "check", "rest": "the tread depth", "hint": "measure how much pattern is left", "pl": "sprawdzić głębokość bieżnika"}, {"v": "jack up", "rest": "the car", "hint": "lift it before you change a wheel", "pl": "podnieść samochód lewarkiem"}]}, "gaps": {"a1": [{"s": "Please fasten your ___.", "a": "seat belt"}, {"s": "We need ___ because the tank is empty.", "a": "petrol"}, {"s": "Turn the ___ to go left.", "a": "wheel"}, {"s": "Use the ___ to open and start the car.", "a": "key"}, {"s": "Close the ___ before we go.", "a": "door"}, {"s": "A flat ___ is a problem. We cannot drive.", "a": "tyre"}], "a2": [{"s": "The left ___ is broken, so we cannot see well at night.", "a": "headlight"}, {"s": "Open the ___ and put the bags inside.", "a": "boot"}, {"s": "Use the ___ before you turn right, so others know.", "a": "indicator"}, {"s": "The right ___ is old and leaves lines on the glass.", "a": "wiper"}, {"s": "A red warning light is on the ___.", "a": "dashboard"}, {"s": "Press the ___ with your foot to stop.", "a": "brake"}], "b1": [{"s": "Pull out the ___, wipe it, and read the oil level.", "a": "dipstick"}, {"s": "The ___ is flat, so the car will not start.", "a": "battery"}, {"s": "The engine is too hot. The ___ may be low.", "a": "coolant"}, {"s": "A red ___ came on, so I stopped safely.", "a": "warning light"}, {"s": "I need a ___ to lift the car before I change the wheel.", "a": "jack"}, {"s": "We had a ___ on the motorway and waited for help.", "a": "breakdown"}, {"s": "If the oil level is low, ___ the oil.", "a": "top up"}], "b2": [{"s": "Press the ___ pedal fully before you change gear.", "a": "clutch"}, {"s": "A loud noise from under the car may mean the ___ has a hole.", "a": "exhaust"}, {"s": "The engine is misfiring, so the ___ may need replacing.", "a": "spark plug"}, {"s": "Squealing when you brake can mean the ___ are worn.", "a": "brake pads"}, {"s": "The battery keeps going flat because the ___ is not charging it.", "a": "alternator"}, {"s": "If the ___ snaps, the engine can be badly damaged.", "a": "timing belt"}, {"s": "The car bounces over bumps, so the ___ may be worn.", "a": "suspension"}, {"s": "Before you agree to any work, ask for a written ___.", "a": "estimate"}]}, "q": {"a1": [{"q": "You need this to start the car. What is it?", "o": ["the door", "the key", "the petrol", "the tyre"], "a": 1, "why": "The key opens and starts the car.", "pl": "Tego potrzebujesz, żeby uruchomić samochód. Co to jest?"}, {"q": "Which word means the belt you wear in the car?", "o": ["seat belt", "key", "wheel", "engine"], "a": 0, "why": "You wear the seat belt to stay safe.", "pl": "Które słowo oznacza pas, który zapinasz w samochodzie?"}, {"q": "You get in the car. What do you do before you drive?", "o": ["Fasten your seat belt.", "Open the window.", "Turn off the engine.", "Look for petrol."], "a": 0, "why": "A seat belt keeps you safe, so fasten it every time.", "pl": "Wsiadasz do samochodu. Co robisz, zanim ruszysz?"}, {"q": "The car will not go. There is no petrol. What do you need?", "o": ["a new key", "a seat belt", "a door", "petrol"], "a": 3, "why": "With no petrol the engine cannot work.", "pl": "Samochód nie jedzie. Nie ma benzyny. Czego potrzebujesz?"}, {"q": "Your friend wants to drive without a seat belt for a short trip. What do you say?", "o": ["\"OK, it is a short trip.\"", "\"Please fasten it. It is safe every time.\"", "\"Turn the wheel.\"", "\"Open the door.\""], "a": 1, "why": "Short trips can be dangerous too. A seat belt is for every trip.", "pl": "Kolega chce jechać bez pasów na krótką trasę. Co mówisz?"}], "a2": [{"q": "Which part do you press to stop the car?", "o": ["the boot", "the brake", "the horn", "the dashboard"], "a": 1, "why": "You press the brake to slow down and stop.", "pl": "Którą część naciskasz, żeby zatrzymać samochód?"}, {"q": "Which word means the space at the back for bags?", "o": ["wiper", "windscreen", "bonnet", "boot"], "a": 3, "why": "The boot is at the back. The bonnet is at the front.", "pl": "Które słowo oznacza miejsce z tyłu na bagaże?"}, {"q": "It is raining hard and you cannot see well. What do you switch on?", "o": ["the horn", "the indicator", "the radio", "the wipers"], "a": 3, "why": "Wipers clean the rain off the windscreen.", "pl": "Pada mocno i słabo widzisz. Co włączasz?"}, {"q": "You want to turn left at the corner. What do you do first?", "o": ["Use the indicator.", "Fill up.", "Open the bonnet.", "Press the horn."], "a": 0, "why": "The indicator shows other drivers that you will turn.", "pl": "Chcesz skręcić w lewo na rogu. Co robisz najpierw?"}, {"q": "A friend says there is a red light on the dashboard, but the car still goes. What is the best choice?", "o": ["Turn on the headlights.", "Press the horn.", "Stop safely and check, or ask for help.", "Drive for another week."], "a": 2, "why": "A red light can mean a serious problem. Check before you drive on.", "pl": "Kolega mówi, że na desce świeci się czerwona kontrolka, ale auto jedzie. Co zrobić?"}], "b1": [{"q": "Which tool do you use to check the oil level?", "o": ["jump leads", "a dipstick", "a jack", "a tow rope"], "a": 1, "why": "A dipstick shows how much oil is in the engine.", "pl": ""}, {"q": "Which word means \"to pull a car that cannot move\"?", "o": ["inflate", "top up", "tow", "service"], "a": 2, "why": "To tow is to pull another vehicle.", "pl": ""}, {"q": "You find a flat tyre on a quiet road. What do you do first?", "o": ["Lift the car at once.", "Keep driving to the garage.", "Top up the coolant.", "Park safely and switch on the hazard lights."], "a": 3, "why": "Get to a safe place before you do anything else.", "pl": ""}, {"q": "The battery is flat. A friend has jump leads. What is the safest plan?", "o": ["Connect them quickly, in any order.", "Start both cars with the cables loose.", "Touch the ends of the cables together to test them.", "Connect the leads in the right order, as in the manual."], "a": 3, "why": "The right order protects you and both cars.", "pl": ""}, {"q": "The service is due, but money is tight and the oil warning light came on. What is the best choice?", "o": ["Book the service now. A warning light can mean engine damage, which costs more.", "Wait a month. Warning lights are usually wrong.", "Top up the coolant instead. It does the same job.", "Ignore it until the car breaks down."], "a": 0, "why": "Repairs after engine damage cost far more than a service.", "pl": ""}], "b2": [{"q": "Which part charges the battery while the engine runs?", "o": ["the exhaust", "the radiator", "the alternator", "the gearbox"], "a": 2, "why": "The alternator makes electricity and charges the battery.", "pl": ""}, {"q": "Which word means \"the grooves on a tyre that grip the road\"?", "o": ["recall", "clutch", "tread", "suspension"], "a": 2, "why": "Tread grips the road and moves water away.", "pl": ""}, {"q": "The engine temperature is rising and there is steam. What is the most likely cause?", "o": ["An old wiper.", "Worn brake pads.", "A coolant leak or a radiator fault.", "A worn clutch."], "a": 2, "why": "Overheating points to the cooling system.", "pl": ""}, {"q": "The garage says you need a new timing belt, which is a big repair. What do you do before saying yes?", "o": ["Pay a deposit before they diagnose.", "Say yes at once to save time.", "Ask them to fit it without telling you the price.", "Ask for a written estimate and check the interval in the manual."], "a": 3, "why": "A written estimate protects you from surprise costs.", "pl": ""}, {"q": "You can fit cheap brake pads yourself or pay a garage to fit branded ones. What is the best argument?", "o": ["Cheap pads always last longer.", "Pads are only cosmetic, so price is all that matters.", "Skip it. The brake pedal will adapt.", "Brakes are safety-critical, so use quality parts fitted correctly. If unsure, pay a qualified mechanic."], "a": 3, "why": "With brakes, a wrong decision can cost more than money.", "pl": ""}]}, "credits": [{"word": "car", "title": "File:2018 Kia Ceed hatchback at ALDI car park, Duncan Road, Gillingham, Kent.jpg", "author": "OathOn", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Ceed_hatchback_at_ALDI_car_park,_Duncan_Road,_Gillingham,_Kent.jpg"}, {"word": "key", "title": "File:Remote central locking.jpg", "author": "James086", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Remote_central_locking.jpg"}, {"word": "wheel", "title": "File:Jaguar XJ Penta (8x18\") alloy wheel.jpg", "author": "Magnus Bäck", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Jaguar_XJ_Penta_(8x18%22)_alloy_wheel.jpg"}, {"word": "tyre", "title": "File:Die Another Day - Aston Martin Vanquish Tyre.jpg", "author": "FR", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Die_Another_Day_-_Aston_Martin_Vanquish_Tyre.jpg"}, {"word": "seat belt", "title": "File:Car seat belt 20160810.jpg", "author": "Santeri Viinamäki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Car_seat_belt_20160810.jpg"}, {"word": "engine", "title": "File:2023 Subaru Outback Limited 2.5 liter 4 cyl engine bay.jpg", "author": "Colin Venable", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:2023_Subaru_Outback_Limited_2.5_liter_4_cyl_engine_bay.jpg"}, {"word": "petrol", "title": "File:EOD Robot opens car door DVIDS349197.jpg", "author": "Spc. Cody Thompson", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:EOD_Robot_opens_car_door_DVIDS349197.jpg"}, {"word": "window", "title": "File:Close-up of the rain drops on a car window. Car in a blurry background.jpg", "author": "Shixart1985", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_the_rain_drops_on_a_car_window._Car_in_a_blurry_background.jpg"}, {"word": "seat", "title": "File:Front Seats - 2014 Scion tC (15851813182).jpg", "author": "Michael Sheehan", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Front_Seats_-_2014_Scion_tC_(15851813182).jpg"}, {"word": "mirror", "title": "File:Rear-view mirror.jpg", "author": "No machine-readable author provided. Dcoetzee assumed (based on copyright claims).", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Rear-view_mirror.jpg"}, {"word": "lights", "title": "File:\"car right side tail lamp.jpg", "author": "Arivumathi", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:%22car_right_side_tail_lamp.jpg"}, {"word": "driver", "title": "File:Driving a car (52355454093).jpg", "author": "Olgierd (Creative Commons licensed only)", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Driving_a_car_(52355454093).jpg"}, {"word": "road", "title": "File:Empty asphalt road through green trees against blue sky 2026.jpg", "author": "Nanduchow", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Empty_asphalt_road_through_green_trees_against_blue_sky_2026.jpg"}, {"word": "steering wheel", "title": "File:Steering Wheel - 2014 Scion tC (15666664387).jpg", "author": "Michael Sheehan", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Steering_Wheel_-_2014_Scion_tC_(15666664387).jpg"}, {"word": "spare wheel", "title": "File:Spare Wheel (49817081232).jpg", "author": "Michael Coghlan from Adelaide, Australia", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Spare_Wheel_(49817081232).jpg"}, {"word": "stop", "title": "File:Stop sign & intersection.jpg", "author": "MarkBuckawicki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Stop_sign_%26_intersection.jpg"}, {"word": "bonnet", "title": "File:1993 Nissan Skyline R32 Race car (23597917762).jpg", "author": "Sicnag", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:1993_Nissan_Skyline_R32_Race_car_(23597917762).jpg"}, {"word": "boot", "title": "File:1951 and 53 Graber Bentley luggage.jpg", "author": "Mr.choppers", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:1951_and_53_Graber_Bentley_luggage.jpg"}, {"word": "brake", "title": "File:Pedal Locations in 2007 Subaru Legacy.jpg", "author": "Tckma at English Wikipedia", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Pedal_Locations_in_2007_Subaru_Legacy.jpg"}, {"word": "headlight", "title": "File:White BMW car from front with bright headlights.jpg", "author": "Mikes Photos on Pixabay", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:White_BMW_car_from_front_with_bright_headlights.jpg"}, {"word": "windscreen", "title": "File:Hailstone-smashed front windshield of a car from 4 July 2010 hailstorm (Limon, eastern Colorado, USA).jpg", "author": "James St. John", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Hailstone-smashed_front_windshield_of_a_car_from_4_July_2010_hailstorm_(Limon,_eastern_Colorado,_USA).jpg"}, {"word": "wiper", "title": "File:Windshield Wiper.jpg", "author": "Cujaniene", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Windshield_Wiper.jpg"}, {"word": "dashboard", "title": "File:Maruthi Suzuki Alto Dashboard 01.jpg", "author": "Vjdeep", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Maruthi_Suzuki_Alto_Dashboard_01.jpg"}, {"word": "horn", "title": "File:Caterham Roadsport building - 028 - Horns - Flickr - exfordy.jpg", "author": "Brian Snelson from Hockley, Essex, England", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Caterham_Roadsport_building_-_028_-_Horns_-_Flickr_-_exfordy.jpg"}, {"word": "fill up", "title": "File:Filling station refueling a car.jpg", "author": "MichalPL", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Filling_station_refueling_a_car.jpg"}, {"word": "handbrake", "title": "File:Handbrake lever.JPG", "author": "User Ballista on en.wikipedia", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Handbrake_lever.JPG"}, {"word": "gearstick", "title": "File:Gear stick (FIAT 500 Abarth).jpg", "author": "Petar Milošević", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Gear_stick_(FIAT_500_Abarth).jpg"}, {"word": "wing mirror", "title": "File:Wing mirror.jpg", "author": "Petar Milošević", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Wing_mirror.jpg"}, {"word": "speedometer", "title": "File:Speedometer (kmh).JPG", "author": "Bluescan sv.wiki", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Speedometer_(kmh).JPG"}, {"word": "fuel gauge", "title": "File:Car Fuel Gauge - Full Gas Tank (52958977635).jpg", "author": "Tony Webster", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Car_Fuel_Gauge_-_Full_Gas_Tank_(52958977635).jpg"}, {"word": "number plate", "title": "File:License plate of Poland 2015.jpg", "author": "User3204", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:License_plate_of_Poland_2015.jpg"}, {"word": "petrol station", "title": "File:Alsager - Sainsbury's petrol station forecourt - Mar 2025.jpg", "author": "Dominic Nelson", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Alsager_-_Sainsbury%27s_petrol_station_forecourt_-_Mar_2025.jpg"}, {"word": "hazard lights", "title": "File:Hazard warning flasher button.jpg", "author": "Santeri Viinamäki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Hazard_warning_flasher_button.jpg"}, {"word": "diesel", "title": "File:SPBU Pertamina 2022.jpg", "author": "Henri Aja", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:SPBU_Pertamina_2022.jpg"}, {"word": "dipstick", "title": "File:Engine oil dipstick.JPG", "author": "Dvortygirl", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Engine_oil_dipstick.JPG"}, {"word": "battery", "title": "File:Battery-boost-whitby.jpg", "author": "Mobiletireservicegta", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Battery-boost-whitby.jpg"}, {"word": "tyre pressure", "title": "File:Porsche Tire Pressure Gauge (9207945919).jpg", "author": "Antti", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Porsche_Tire_Pressure_Gauge_(9207945919).jpg"}, {"word": "warning light", "title": "File:Check Engine.jpg", "author": ".kkursor", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Check_Engine.jpg"}, {"word": "flat tyre", "title": "File:Flat tire on the right side of the car.jpg", "author": "Zm05gamer", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Flat_tire_on_the_right_side_of_the_car.jpg"}, {"word": "jack", "title": "File:Sealey hydraulic jack and jack stand.jpg", "author": "Mark Hunter", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Sealey_hydraulic_jack_and_jack_stand.jpg"}, {"word": "jump leads", "title": "File:Booster cables.jpg", "author": "Qurren", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Booster_cables.jpg"}, {"word": "service", "title": "File:Car mechanic at motijheel 2.jpg", "author": "Wasiul Bahar", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Car_mechanic_at_motijheel_2.jpg"}, {"word": "tow", "title": "File:Naha Okinawa Japan JAF-Towing-car-01.jpg", "author": "CEphoto, Uwe Aranas", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_JAF-Towing-car-01.jpg"}, {"word": "oil filter", "title": "File:Filtro olio avvitabile.JPG", "author": "Elwood", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Filtro_olio_avvitabile.JPG"}, {"word": "brake fluid", "title": "File:Brake fluid reservoir in Škoda Fabia I.jpg", "author": "Frettie", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Brake_fluid_reservoir_in_%C5%A0koda_Fabia_I.jpg"}, {"word": "screenwash", "title": "File:Windshield washer fluid can.jpg", "author": "Santeri Viinamäki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Windshield_washer_fluid_can.jpg"}, {"word": "warning triangle", "title": "File:Triangle de présignalisation.JPG", "author": "Roulex 45", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Triangle_de_pr%C3%A9signalisation.JPG"}, {"word": "wheel brace", "title": "File:Kreuzschlüssel,Lug wrenches.jpg", "author": "M_H.DE", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Kreuzschl%C3%BCssel,Lug_wrenches.jpg"}, {"word": "oil leak", "title": "File:Spilled oil in a parking lot 02.jpg", "author": "Kritzolina", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Spilled_oil_in_a_parking_lot_02.jpg"}, {"word": "socket wrench", "title": "File:Socket set with two ratchets in metal box.jpeg", "author": "Pittigrilli~commonswiki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Socket_set_with_two_ratchets_in_metal_box.jpeg"}, {"word": "clutch", "title": "File:Clutch (7097579175).jpg", "author": "Tino Rossini from Toronto, Canada", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Clutch_(7097579175).jpg"}, {"word": "gearbox", "title": "File:Porsche-gearbox-cutaway.jpg", "author": "Unknown", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Porsche-gearbox-cutaway.jpg"}, {"word": "exhaust", "title": "File:Car exhaust pipe.jpg", "author": "Santeri Viinamäki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Car_exhaust_pipe.jpg"}, {"word": "spark plug", "title": "File:Spark plug.jpg", "author": "Unknown", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Spark_plug.jpg"}, {"word": "brake pads", "title": "File:Performance Disk Brake Pads.jpg", "author": "Treemonster86", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Performance_Disk_Brake_Pads.jpg"}, {"word": "tread", "title": "File:All Season tire tread and code.JPG", "author": "Ken T1381", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:All_Season_tire_tread_and_code.JPG"}, {"word": "wheel nut", "title": "File:Dülmen, Automeile auf dem Kartoffelmarkt, Ford Mustang -- 2019 -- 9900.jpg", "author": "Dietmar Rabich", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Automeile_auf_dem_Kartoffelmarkt,_Ford_Mustang_--_2019_--_9900.jpg"}, {"word": "alternator", "title": "File:Car alternator on a workbench surrounded by various auto parts in a garage setting.jpg", "author": "Shixart1985", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Car_alternator_on_a_workbench_surrounded_by_various_auto_parts_in_a_garage_setting.jpg"}, {"word": "timing belt", "title": "File:2001 honda accord timing belt-terabass.jpg", "author": "Terabass", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:2001_honda_accord_timing_belt-terabass.jpg"}, {"word": "radiator", "title": "File:Antifreeze in the radiator.jpg", "author": "EvelynGiggles", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Antifreeze_in_the_radiator.jpg"}, {"word": "brake disc", "title": "File:Disk brake dsc03682.jpg", "author": "Unknown", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Disk_brake_dsc03682.jpg"}, {"word": "shock absorber", "title": "File:De Ram shock absorber on 1933 Alfa Romeo 8c 2300 Monza.jpg", "author": "Prova MO", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:De_Ram_shock_absorber_on_1933_Alfa_Romeo_8c_2300_Monza.jpg"}, {"word": "catalytic converter", "title": "File:Catalytic converter 20230510.jpg", "author": "Santeri Viinamäki", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Catalytic_converter_20230510.jpg"}, {"word": "axle stand", "title": "File:Unterstellbock (20).jpg", "author": "Markmons", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Unterstellbock_(20).jpg"}]};</script>
+<script>
+(function(){
+"use strict";
+var D=window.LESSON_DATA, LV=["a1","a2","b1","b2"], lv="a2";
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function pl(t){return t?'<span class="pl" lang="pl">'+esc(t)+'</span>':""}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+
+/* Placer: click a tile in the bank, then click a target. mode "color" keeps wrong chips red; mode "return" returns wrong chips. */
+function Placer(o){
+  var bank=o.bank, tgts=o.targets, items=o.items, answers=o.answers, mode=o.mode, fb=o.fb;
+  var placed={}, locked={}, sel=null, order=shuf(items.map(function(i){return i.id})), checked=false, shown=false;
+  function label(id){for(var i=0;i<items.length;i++)if(items[i].id===id)return items[i].label;return id}
+  function used(id){for(var k in placed)if(placed[k]===id)return true;return false}
+  function say(t,c){if(fb){fb.textContent=t;fb.className="feedback "+(c||"")}}
+  function draw(){
+    bank.innerHTML='<div class="bank-head">Word bank <span class="pl" lang="pl" style="display:inline">· bank słówek</span></div>';
+    var w=el("div","bank-words");
+    order.forEach(function(id){if(used(id))return;var b=el("button","tile",esc(label(id)));b.type="button";b.setAttribute("data-id",id);if(sel===id)b.classList.add("sel");b.onclick=function(){if(shown)return;sel=(sel===id?null:id);draw()};w.appendChild(b)});
+    if(!w.children.length)w.appendChild(el("span","empty-note","All placed. Press Check."));
+    bank.appendChild(w);
+    $$("[data-t]",tgts).forEach(function(t){
+      var id=t.getAttribute("data-t"), slot=t.classList.contains("slot")?t:$(".tslot",t);
+      slot.innerHTML="";t.classList.remove("ok","bad","miss");
+      var p=placed[id];
+      if(p){var c=el("button","chip",esc(label(p)));c.type="button";c.setAttribute("data-chip",p);
+        if(shown)c.classList.add("shown");
+        else if(locked[id]){c.classList.add("ok");t.classList.add("ok")}
+        else if(checked&&mode==="color"){var good=answers[id]===p;c.classList.add(good?"ok":"bad");t.classList.add(good?"ok":"bad")}
+        c.onclick=function(e){e.stopPropagation();if(locked[id]||shown)return;delete placed[id];checked=false;draw()};slot.appendChild(c)}
+      else if(checked&&mode==="color")t.classList.add("miss");
+    });
+  }
+  function put(id){if(shown||locked[id])return;if(!sel)return;if(placed[id])delete placed[id];placed[id]=sel;sel=null;checked=false;say("");draw()}
+  $$("[data-t]",tgts).forEach(function(t){t.onclick=function(){put(t.getAttribute("data-t"))}});
+  this.check=function(){
+    if(shown)return;var ids=Object.keys(answers),right=0,wrong=0,empty=0;
+    ids.forEach(function(id){var p=placed[id];if(!p)empty++;else if(p===answers[id]){right++;if(mode==="return")locked[id]=true}else{wrong++;if(mode==="return")delete placed[id]}});
+    checked=true;sel=null;draw();
+    if(right===ids.length)say("All "+ids.length+" correct. Well done!","good");
+    else say(right+" of "+ids.length+" correct."+(wrong?(mode==="return"?" Wrong ones went back to the bank.":" Click a red chip to try again."):"")+(empty?" "+empty+" still empty.":""),wrong?"err":"warn");
+  };
+  this.show=function(){placed={};for(var id in answers)placed[id]=answers[id];shown=true;checked=false;sel=null;draw();say("Answers shown. Press Try again to practise.","warn")};
+  this.reset=function(){placed={};locked={};sel=null;checked=false;shown=false;order=shuf(order);say("");draw()};
+  draw();
+}
+
+var P={};
+function bindBtns(k,pfx){$("#"+pfx+"-check").onclick=function(){P[k]&&P[k].check()};$("#"+pfx+"-show").onclick=function(){P[k]&&P[k].show()};$("#"+pfx+"-reset").onclick=function(){P[k]&&P[k].reset()}}
+
+var wf=0, mr=0;
+var BADGE={noun:["b-noun","noun"],verb:["b-verb","verb"],adjective:["b-adj","adj"],adj:["b-adj","adj"],"phrasal verb":["b-phr","phrasal"]};
+function badgeHtml(x){var p=String(x.pos||"").toLowerCase(),k=BADGE[p];
+  if(!k){if(p.indexOf("phrasal")>=0)k=BADGE["phrasal verb"];else if(p.indexOf("noun")>=0&&p.indexOf("verb")>=0)k=["b-noun","noun · verb"];else if(p.indexOf("verb")>=0)k=BADGE.verb;else if(p.indexOf("adj")>=0)k=BADGE.adjective;else k=["b-noun",p||"word"]}
+  var m=String(x.w).replace(/[^A-Za-z]/g,"").slice(0,2);m=m.charAt(0).toUpperCase()+m.slice(1).toLowerCase();
+  return '<div class="badge '+k[0]+'" aria-hidden="true"><span class="mono">'+esc(m)+'</span><span class="bl">'+esc(k[1])+'</span></div>'}
+function chunks(n){var c=[];for(var i=0;i<n;i+=10)c.push([i,Math.min(n,i+10)]);return c}
+function pills(box,opts,cur,cb){box.innerHTML="";if(opts.length<2){box.hidden=true;return}box.hidden=false;
+  opts.forEach(function(o,i){if(o.label){box.appendChild(el("span","pills-label",esc(o.label)));return}var b=el("button","pill",esc(o.t));b.type="button";b.setAttribute("aria-pressed",o.v===cur?"true":"false");b.setAttribute("data-v",o.v);b.onclick=function(){cb(o.v)};box.appendChild(b)})}
+function renderWords(){
+  var all=D.words[lv],ch=chunks(all.length);if(wf>ch.length)wf=0;
+  var opts=[{v:0,t:"All "+all.length}];ch.forEach(function(c,i){opts.push({v:i+1,t:"Words "+(c[0]+1)+"–"+c[1]})});
+  pills($("#w-pills"),ch.length>1?opts:[],wf,function(v){wf=v;renderWords()});
+  var w=wf?all.slice(ch[wf-1][0],ch[wf-1][1]):all;
+  $("#n-words").textContent="("+(wf?w.length+" of "+all.length:all.length)+")";var g=$("#cards");g.innerHTML="";
+  w.forEach(function(x){
+    var vis=x.img?'<div class="vis"><img src="'+esc(x.img)+'" alt="'+esc(x.w)+'" width="84" height="60" decoding="async"></div>':'<div class="vis">'+badgeHtml(x)+'</div>';
+    var c=el("div","card",vis+'<div><span class="w">'+esc(x.w)+'</span><span class="pos">'+esc(x.pos)+'</span></div><div class="df">'+esc(x.df)+'</div><div class="ex">&ldquo;'+esc(x.ex)+'&rdquo;</div>'+pl(x.pl));
+    var im=$("img",c);if(im)im.onerror=function(){var v=$(".vis",c);if(v)v.innerHTML=badgeHtml(x)};
+    g.appendChild(c)});
+}
+function renderMatch(){
+  var all=D.words[lv],ch=chunks(all.length);if(mr>=ch.length)mr=0;
+  pills($("#m-rounds"),ch.length>1?[{label:"Round"}].concat(ch.map(function(c,i){return{v:i,t:"Round "+(i+1)+" · words "+(c[0]+1)+"–"+c[1]}})):[],mr,function(v){mr=v;renderMatch()});
+  var w=all.slice(ch[mr][0],ch[mr][1]),t=$("#m-targets");t.innerHTML="";var ans={};$("#m-fb").textContent="";$("#m-fb").className="feedback";
+  shuf(w).forEach(function(x){var b=el("div","tbox",'<div class="tslot"></div><div class="tb">'+esc(x.df)+pl(x.pl)+'</div>');b.setAttribute("data-t",x.w);t.appendChild(b);ans[x.w]=x.w});
+  P.m=new Placer({bank:$("#m-bank"),targets:t,items:w.map(function(x){return{id:x.w,label:x.w}}),answers:ans,mode:"color",fb:$("#m-fb")});
+}
+function renderCredits(){var c=D.credits||[],box=$("#credits");if(!box)return;if(!c.length){box.hidden=true;return}box.hidden=false;
+  $("#credit-list").innerHTML=c.map(function(x){return '<li><strong>'+esc(x.word)+'</strong>: '+esc(x.title.replace(/^File:/,""))+' &mdash; '+esc(x.author)+', '+esc(x.license)+' (<a href="'+esc(x.url)+'" target="_blank" rel="noopener">source</a>)</li>'}).join("")}
+function renderColl(){
+  var c=D.coll[lv],t=$("#c-targets");t.innerHTML="";var ans={},seen={},items=[];
+  c.forEach(function(x,i){var b=el("div","tbox",'<div class="tslot"></div><div class="tb"><strong>&hellip; '+esc(x.rest)+'</strong> <span class="hint">('+esc(x.hint)+')</span>'+pl(x.pl)+'</div>');b.setAttribute("data-t","c"+i);t.appendChild(b);ans["c"+i]=x.v;if(!seen[x.v]){seen[x.v]=1;items.push({id:x.v,label:x.v})}});
+  P.c=new Placer({bank:$("#c-bank"),targets:t,items:items,answers:ans,mode:"color",fb:$("#c-fb")});
+}
+function renderGaps(){
+  var g=D.gaps[lv],box=$("#g-sents");box.innerHTML="";var ans={},items=[];
+  g.forEach(function(x,i){var parts=x.s.split("___");var d=el("div","sent");d.appendChild(document.createTextNode((i+1)+". "+parts[0]));var s=el("span","slot");s.setAttribute("data-t","g"+i);d.appendChild(s);d.appendChild(document.createTextNode(parts[1]||""));box.appendChild(d);ans["g"+i]=x.a;items.push({id:x.a,label:x.a})});
+  P.g=new Placer({bank:$("#g-bank"),targets:box,items:items,answers:ans,mode:"return",fb:$("#g-fb")});
+}
+var QT=["Recall","Recall","Scenario","Scenario","Stretch"], qsel={}, qstate="";
+function renderQs(){
+  var qs=D.q[lv],box=$("#q-list");box.innerHTML="";qsel={};qstate="";$("#q-fb").textContent="";$("#q-fb").className="feedback";
+  qs.forEach(function(q,i){
+    var c=el("div","qcard",'<div class="qtag">Q'+(i+1)+' &middot; '+QT[i]+'</div><div class="qtext">'+esc(q.q)+'</div>'+pl(q.pl)+'<div class="opts" role="radiogroup"></div><div class="why" hidden></div>');
+    c.setAttribute("data-q",i);var o=$(".opts",c);
+    q.o.forEach(function(t,j){var b=el("button","opt",esc(t));b.type="button";b.setAttribute("role","radio");b.setAttribute("aria-checked","false");b.setAttribute("data-o",j);
+      b.onclick=function(){if(qstate==="shown")return;qsel[i]=j;$$(".opt",o).forEach(function(x){x.setAttribute("aria-checked",x===b?"true":"false")});c.className="qcard";$(".why",c).hidden=true;qstate=""};o.appendChild(b)});
+    box.appendChild(c)});
+}
+function qMark(show){
+  var qs=D.q[lv],right=0,empty=0;
+  $$(".qcard").forEach(function(c,i){var q=qs[i];c.className="qcard";var sel=qsel[i];$$(".opt",c).forEach(function(b,j){b.classList.remove("ok","bad");if(show){b.setAttribute("aria-checked",j===q.a?"true":"false");if(j===q.a)b.classList.add("ok")}else if(sel===j){b.classList.add(j===q.a?"ok":"bad")}});
+    var why=$(".why",c);
+    if(show){why.hidden=false;why.textContent=q.why}
+    else if(sel==null){empty++;c.classList.add("miss");why.hidden=true}
+    else if(sel===q.a){right++;c.classList.add("ok");why.hidden=false;why.textContent=q.why}
+    else{c.classList.add("bad");why.hidden=true}});
+  var fb=$("#q-fb");
+  if(show){qstate="shown";fb.textContent="Answers shown.";fb.className="feedback warn"}
+  else{fb.textContent=right+" of "+qs.length+" correct."+(empty?" "+empty+" unanswered.":"");fb.className="feedback "+(right===qs.length?"good":"err")}
+}
+/* Quick Game: fast solo/pair review of the current level's words (Picture Quiz / Definition Sprint). */
+var QG={mode:"pic",secs:0,deck:[],i:0,score:0,streak:0,best:0,miss:[],left:0,iv:null,done:false,answered:false,hint:false,review:false};
+function qgPlOn(){return !document.body.classList.contains("esl-pl-off")}
+function qgPhotos(){return D.words[lv].filter(function(x){return x.img})}
+function qgEff(){return QG.mode==="pic"&&qgPhotos().length>=4?"pic":"def"}
+function qgPills(){$$("#qg-mode .pill").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-v")===QG.mode?"true":"false")});$$("#qg-time .pill").forEach(function(b){b.setAttribute("aria-pressed",+b.getAttribute("data-v")===QG.secs?"true":"false")})}
+function qgStart(words){
+  clearInterval(QG.iv);QG.iv=null;
+  var eff=qgEff(),n=qgPhotos().length;
+  $("#qg-note").textContent=QG.mode==="pic"&&eff!=="pic"?"Only "+n+" photo"+(n===1?"":"s")+" at this level, so this round uses definitions instead.":"";
+  var pool=words||(eff==="pic"?qgPhotos():D.words[lv]);
+  QG.review=!!words;QG.deck=shuf(pool);QG.i=0;QG.score=0;QG.streak=0;QG.best=0;QG.miss=[];QG.done=false;QG.left=QG.secs;
+  $("#qg-n").textContent="("+D.words[lv].length+" words · "+n+" photos)";
+  if(QG.secs)QG.iv=setInterval(qgTick,1000);
+  qgShow();
+}
+function qgTick(){if(QG.done||$("#p-game").hidden)return;QG.left=Math.max(0,QG.left-1);qgStats();if(!QG.left){qgEnd(true)}}
+function qgStats(){$("#qg-pos").textContent=Math.min(QG.i+1,QG.deck.length)+"/"+QG.deck.length;$("#qg-score").textContent=QG.score;$("#qg-streak").textContent=QG.streak;
+  var c=$("#qg-clock");c.hidden=!QG.secs;$("#qg-left").textContent=QG.left;c.classList.toggle("low",QG.secs>0&&QG.left<=10)}
+function qgOpts(x){var others=shuf(D.words[lv].filter(function(y){return y.w!==x.w}));var same=others.filter(function(y){return y.pos===x.pos});var rest=others.filter(function(y){return y.pos!==x.pos});
+  return shuf(same.concat(rest).slice(0,3).map(function(y){return y.w}).concat([x.w]))}
+function qgShow(){
+  var x=QG.deck[QG.i],card=$("#qg-card");QG.answered=false;QG.hint=false;$("#qg-fb").textContent="";$("#qg-fb").className="feedback";
+  $("#qg-play").hidden=false;$("#qg-endrow").hidden=true;$("#qg-hint").disabled=false;$("#qg-next").disabled=false;
+  var usePic=qgEff()==="pic"&&x.img;QG.opts=qgOpts(x);
+  card.innerHTML=(usePic?'<div class="qg-q">What is this?</div><img class="qg-img" id="qg-img" src="'+esc(x.img)+'" alt="Photo to name" decoding="async">':'<div class="qg-q">Which word means this?</div><div class="qg-def">'+esc(x.df)+'</div>'+pl(x.pl))+
+    '<div class="qg-hint" id="qg-hinttxt" hidden></div><div class="qg-opts" role="group" aria-label="Answers">'+QG.opts.map(function(o){return '<button type="button" class="qg-opt" data-o="'+esc(o)+'">'+esc(o)+'</button>'}).join("")+'</div>';
+  var im=$("#qg-img");if(im)im.onerror=function(){var d=el("div","qg-def",esc(x.df));im.parentNode.replaceChild(d,im)};
+  $$(".qg-opt",card).forEach(function(b){b.onclick=function(){qgPick(b)}});
+  qgStats();
+}
+function qgPick(b){
+  if(QG.answered||QG.done)return;QG.answered=true;var x=QG.deck[QG.i],ok=b.getAttribute("data-o")===x.w;
+  $$(".qg-opt").forEach(function(o){o.disabled=true;if(o.getAttribute("data-o")===x.w)o.classList.add("ok")});
+  $("#qg-hint").disabled=true;
+  if(ok){if(!QG.hint){QG.score++;QG.streak++;if(QG.streak>QG.best)QG.best=QG.streak}else QG.streak=0;
+    $("#qg-fb").textContent=QG.hint?"Correct (with a hint, no point).":"Correct!";$("#qg-fb").className="feedback good";
+    setTimeout(function(){if(QG.deck[QG.i]===x&&QG.answered&&!QG.done)qgNext()},900)}
+  else{b.classList.add("bad");QG.streak=0;QG.miss.push(x);$("#qg-fb").textContent="Not quite. The answer is \u201c"+x.w+"\u201d. Press Next.";$("#qg-fb").className="feedback err"}
+  qgStats();
+}
+function qgNext(){if(QG.done)return;if(!QG.answered){QG.miss.push(QG.deck[QG.i]);QG.streak=0}QG.i++;if(QG.i>=QG.deck.length)qgEnd(false);else qgShow()}
+function qgEnd(timeUp){
+  QG.done=true;clearInterval(QG.iv);QG.iv=null;
+  var seen={},miss=QG.miss.filter(function(x){if(seen[x.w])return false;seen[x.w]=1;return true});QG.miss=miss;
+  var asked=timeUp?QG.i+(QG.answered?1:0):QG.deck.length;
+  $("#qg-card").innerHTML='<div class="qg-q">'+(timeUp?"Time is up":"Round complete")+'</div><div class="qg-end">Score '+QG.score+' / '+asked+' &middot; Best streak '+QG.best+'</div>'+pl(timeUp?"Koniec czasu":"Koniec rundy")+
+    (miss.length?'<div class="qg-miss">To review: '+miss.map(function(x){return esc(x.w)}).join(", ")+'</div>':'<div class="qg-miss">No mistakes. Great job!</div>');
+  $("#qg-fb").textContent="";$("#qg-play").hidden=true;$("#qg-endrow").hidden=false;$("#qg-review").hidden=!miss.length;
+  qgStats();
+}
+function qgHint(){if(QG.answered||QG.done)return;QG.hint=true;var x=QG.deck[QG.i],h=$("#qg-hinttxt");
+  var first=x.w.charAt(0).toUpperCase()+" "+x.w.slice(1).replace(/[A-Za-z]/g,"_").split("").join(" ");
+  h.innerHTML=qgPlOn()&&$("#qg-img")?'<span class="pl" lang="pl">'+esc(x.pl)+'</span>':esc(first);h.hidden=false}
+function renderGame(){qgPills();qgStart()}
+$$("#qg-mode .pill").forEach(function(b){b.onclick=function(){QG.mode=b.getAttribute("data-v");renderGame()}});
+$$("#qg-time .pill").forEach(function(b){b.onclick=function(){QG.secs=+b.getAttribute("data-v");renderGame()}});
+$("#qg-hint").onclick=qgHint;$("#qg-next").onclick=qgNext;$("#qg-again").onclick=function(){qgStart()};$("#qg-again2").onclick=function(){qgStart()};
+$("#qg-review").onclick=function(){if(QG.miss.length)qgStart(QG.miss.slice())};
+if(window.MutationObserver)new MutationObserver(function(){var h=$("#qg-hinttxt");if(h&&!h.hidden&&!QG.answered){qgHint()}}).observe(document.body,{attributes:true,attributeFilter:["class"]});
+function setLevel(l){
+  if(l!==lv){wf=0;mr=0}lv=l;$$("#level-toggle .level-btn").forEach(function(b){var on=b.getAttribute("data-level")===l;b.classList.toggle("is-on",on);b.setAttribute("aria-pressed",on?"true":"false")});
+  document.body.setAttribute("data-level",l);
+  window.LESSON.vocab=D.words[l].map(function(x){return{word:x.w,def:x.df,pl:x.pl}});
+  renderWords();renderMatch();renderColl();renderGaps();renderQs();renderGame();
+}
+function tab(n){$$(".tab").forEach(function(t){t.setAttribute("aria-selected",t.getAttribute("data-tab")===n?"true":"false")});$$(".panel").forEach(function(p){p.hidden=(p.id!=="p-"+n)});}
+$$(".tab").forEach(function(t){t.onclick=function(){tab(t.getAttribute("data-tab"))}});
+$$("#level-toggle .level-btn").forEach(function(b){b.onclick=function(){setLevel(b.getAttribute("data-level"))}});
+bindBtns("m","m");bindBtns("c","c");bindBtns("g","g");
+$("#q-check").onclick=function(){qMark(false)};$("#q-show").onclick=function(){qMark(true)};$("#q-reset").onclick=renderQs;
+$$("#opinion .op-btn").forEach(function(b){b.onclick=function(){$$("#opinion .op-btn").forEach(function(x){x.setAttribute("aria-checked",x===b?"true":"false")})}});
+window.LESSON={title:D.title,vocab:[]};
+renderCredits();
+window.__lesson={getLevel:function(){return lv}};
+setLevel("a2");
+})();
+</script>
+<script>
+/* Web Polish on/off toggle (replaces the desktop app helper) */
+(function(){
+  var KEY="esl-polish-help", on=true;
+  try{ if(localStorage.getItem(KEY)==="off") on=false; }catch(e){}
+  var st=document.createElement("style");
+  st.textContent="body.esl-pl-off .pl-hint,body.esl-pl-off .pl-inline,body.esl-pl-off .pl-mark,body.esl-pl-off .chip-pl,body.esl-pl-off .pl:not(button):not(input):not(select):not(textarea),body.esl-pl-off [lang='pl']:not(button):not(input):not(select):not(textarea){display:none!important}"+
+  "#btn-polish-help{cursor:pointer;font-family:inherit;background:#fff;color:#1B2A49;border:2px solid #1B2A49;border-radius:999px;padding:.3rem .8rem;min-height:36px;font-size:.8rem;font-weight:700;line-height:1.2;white-space:nowrap}"+
+  "#esl-pl-toggle-host{display:flex;justify-content:flex-end;padding:8px 12px 0}";
+  document.head.appendChild(st);
+  var btn=document.createElement("button");
+  btn.type="button"; btn.id="btn-polish-help"; btn.className="tool esl-pl-toggle";
+  function paint(){
+    document.body.classList.toggle("esl-pl-off",!on);
+    btn.textContent=on?"Polish: on":"Polish: off";
+    btn.setAttribute("aria-pressed",on?"true":"false");
+    btn.setAttribute("aria-label","Polish help: "+(on?"on":"off"));
+  }
+  btn.addEventListener("click",function(){
+    on=!on; try{localStorage.setItem(KEY,on?"on":"off");}catch(e){} paint();
+  });
+  var host=document.createElement("div"); host.id="esl-pl-toggle-host"; host.appendChild(btn);
+  document.body.insertBefore(host,document.body.firstChild);
+  paint();
+})();
+</script>
+</body>
+</html>

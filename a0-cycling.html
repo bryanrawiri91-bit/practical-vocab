@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Cycling — Starter (A0) &middot; Practical Vocabulary</title>
+<style>
+:root{--navy:#1B2A49;--teal:#0E8A6B;--teal-lt:#E6F5F0;--line:#D3CBBB;--muted:#566176;--bg:#FBF8F2;--ok:#1E8E4E;--okbg:#E3F5EA;--bad:#C0392B;--badbg:#FBE7E4;--amb:#A86A0B;--ambbg:#FFF1CF;--r:14px}
+*{box-sizing:border-box}
+html{font-size:18px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--navy);background:var(--bg);line-height:1.5}
+button{font:inherit;color:inherit}
+button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.site-header{background:#fff;border-bottom:3px solid var(--teal)}
+.header-inner{max-width:1100px;margin:0 auto;padding:.45rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;justify-content:space-between}
+.kicker{margin:0;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+h1{margin:0;font-size:1.45rem;line-height:1.2}
+.toolbar{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.set-switch{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.set-label{font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--muted)}
+.set-btn,.tool{font-size:.88rem;font-weight:700;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:999px;padding:.3rem .85rem;min-height:44px;cursor:pointer}
+.set-btn .sub{display:block;font-size:.68rem;font-weight:600;opacity:.85;line-height:1.1}
+.set-btn.is-on{background:var(--navy);color:#fff}
+#btn-polish-help{display:none!important}
+#btn-pl-a0[aria-pressed=true]{background:var(--teal-lt);border-color:var(--teal)}
+.nav{max-width:1100px;margin:0 auto;padding:.4rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem}
+.tab{font-weight:800;font-size:1rem;padding:.4rem 1rem;min-height:46px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.tab[aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+main{max-width:1100px;margin:0 auto;padding:.4rem 1rem 2.5rem}
+.panel[hidden],#all20[hidden]{display:none}
+body.show-all .panel{display:none}
+h2{font-size:1.3rem;margin:.3rem 0 .1rem}
+.lead{margin:.1rem 0;font-size:1rem}
+.pl{display:block;font-style:italic;font-size:.86em;color:var(--muted);font-weight:500;line-height:1.4}
+.pl-inline{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,430px),1fr));gap:.8rem;margin-top:.7rem}
+.card{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.7rem .9rem;display:grid;grid-template-columns:140px minmax(0,1fr);gap:.2rem .9rem;align-items:start;min-width:0}
+.card .icobox{grid-row:1/3;width:140px;height:100px;border-radius:10px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pic{display:block}.pic img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}.pic .fb{display:none}.pic.nophoto img{display:none}.pic.nophoto .fb{display:block}
+.icobox .pic{width:100%;height:100%}
+.card .icon{width:84px;height:84px}
+.term{margin:0;font-size:1.5rem;line-height:1.2;font-weight:800}
+.pron{margin:.05rem 0;font-size:.95rem;color:var(--muted)}
+.pron b{color:var(--navy);font-size:1.05rem}
+.plmain{font-size:1.12rem;font-style:normal;color:var(--navy);font-weight:700;margin:.1rem 0}
+.audio{min-height:44px;padding:.2rem .9rem;border-radius:10px;border:2px solid var(--navy);background:#fff;font-weight:700;cursor:pointer;font-size:.95rem}
+.audio.mini{padding:.2rem .6rem;min-width:48px}
+.audio:active{background:var(--teal-lt)}
+.arow{display:flex;gap:.45rem;flex-wrap:wrap;margin:.3rem 0}
+.phrase{grid-column:1/3;border-top:1px dashed var(--line);padding-top:.45rem;display:flex;align-items:center;gap:.6rem}
+.ph{font-size:1.15rem;font-weight:700}
+.phpl{grid-column:1/3;margin-top:-.2rem}
+.bank{position:sticky;top:0;z-index:5;background:var(--bg);padding:.4rem 0 .5rem;border-bottom:1px solid var(--line);margin-top:.4rem}
+.bank-head{font-size:.74rem;font-weight:800;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.bank-words{display:flex;flex-wrap:wrap;gap:.5rem;min-height:48px}
+.tile,.chip{font-weight:700;font-size:1.05rem;min-height:46px;padding:.3rem 1rem;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.tile.sel{outline:3px solid var(--teal);outline-offset:1px;background:var(--teal-lt)}
+.chip{background:var(--navy);color:#fff;min-height:40px;padding:.15rem .8rem}
+.empty-note{font-size:.92rem;color:var(--muted);align-self:center}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:.55rem;margin-top:.6rem}
+.tbox{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.4rem .7rem;display:grid;grid-template-columns:76px minmax(0,1fr) minmax(8.5rem,auto);gap:.7rem;align-items:center;cursor:pointer;min-width:0}
+.tbox .pic{width:72px;height:50px;border-radius:8px;overflow:hidden;outline:1px solid var(--line)}
+.tbox .icon{width:52px;height:52px}
+.tbox .plterm{font-size:1.15rem;font-weight:700;font-style:normal;color:var(--navy)}
+.tbox .tslot,.psent .slot{min-height:46px;min-width:8.5rem;border:2px dashed var(--navy);border-radius:10px;display:inline-flex;align-items:center;justify-content:center;padding:.1rem;background:#fff}
+.tbox.ok,.psent .slot.ok{border-color:var(--ok);background:var(--okbg)}
+.tbox.bad,.psent .slot.bad{border-color:var(--bad);background:var(--badbg)}
+.tbox.miss,.psent .slot.miss{border-color:var(--amb);background:var(--ambbg)}
+.tbox.shown,.psent .slot.shown{border-color:var(--teal);background:var(--teal-lt)}
+.psent{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.55rem .8rem;margin:.55rem 0;display:grid;grid-template-columns:auto 1fr;gap:.2rem .7rem;align-items:center}
+.psent .stext{font-size:1.25rem;font-weight:600;line-height:2.4}
+.psent .pl{grid-column:2}
+.psent .slot{margin:0 .2rem;vertical-align:middle}
+.psent .slot.ok{border-style:solid}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0 .2rem}
+.btn{font-weight:800;font-size:1rem;min-height:48px;padding:.35rem 1.2rem;border-radius:10px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
+.btn-gold{background:#F2B544;border-color:#F2B544;color:var(--navy)}.btn-ghost{background:#fff;color:var(--navy)}
+.feedback{min-height:1.5rem;font-weight:700;margin:.3rem 0}
+.feedback.good{color:var(--ok)}.feedback.warn{color:var(--amb)}.feedback.err{color:var(--bad)}
+.qcard{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:.6rem .85rem;margin:.6rem 0}
+.qcard.ok{border-color:var(--ok);background:var(--okbg)}
+.qcue{display:flex;align-items:center;gap:.6rem;margin:0;font-size:1.15rem;font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.5rem;margin:.55rem 0 .2rem}
+.opt{min-height:54px;font-size:1.15rem;font-weight:800;border-radius:12px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.opt.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.amber{background:var(--ambbg);border-color:var(--amb);color:var(--amb);cursor:default}
+.opt.shown{background:var(--teal-lt);border-color:var(--teal)}
+.qwhy{min-height:1.4rem;margin:.2rem 0;font-weight:700;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.qwhy.ok{color:var(--ok)}.qwhy.amber{color:var(--amb)}
+#audio-note{color:var(--amb);font-weight:700;margin:.4rem 0}
+#all20 h2{margin-top:.6rem}
+.sheet{width:100%;border-collapse:collapse;background:#fff;margin-top:.6rem}
+.sheet th,.sheet td{border:1px solid var(--line);padding:.35rem .6rem;text-align:left;vertical-align:middle}
+.sheet th{background:var(--teal-lt);font-size:.85rem}
+.sheet .setrow td{background:#F1ECE0;font-weight:800}
+.sheet .icon{width:40px;height:40px}
+.sheet .pic{width:56px;height:40px;border-radius:6px;overflow:hidden;outline:1px solid var(--line)}
+.sheet tr:not(.setrow) td:first-child{width:68px;padding:.25rem .4rem}
+#credits{max-width:1100px;margin:.5rem auto 0;padding:.4rem 1rem;font-size:.82rem;color:var(--muted)}#credits summary{cursor:pointer;font-weight:700;min-height:32px}#credits ul{margin:.4rem 0 0;padding-left:1.1rem;columns:2 360px}#credits li{margin:.15rem 0;break-inside:avoid}#credits a{color:var(--muted)}
+.sheet .en{font-size:1.15rem;font-weight:800}
+footer{max-width:1100px;margin:0 auto;padding:.5rem 1rem 1.5rem;color:var(--muted);font-size:.8rem}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.card{grid-template-columns:110px minmax(0,1fr)}.card .icobox{width:110px;height:80px}.tbox{grid-template-columns:64px 1fr}.tbox .pic{width:60px;height:42px}.tbox .tslot{grid-column:1/3}}
+@media print{.nav,.toolbar,.row,.audio,#audio-note{display:none!important}.panel{display:none!important}#all20{display:block!important}body{background:#fff}}
+</style>
+<style id="web-polish-css">body.esl-pl-off .pl-hint,body.esl-pl-off .pl-inline,body.esl-pl-off .pl-mark,body.esl-pl-off .chip-pl,body.esl-pl-off .pl:not(button):not(input):not(select):not(textarea),body.esl-pl-off [lang='pl']:not(button):not(input):not(select):not(textarea){display:none!important}</style>
+</head>
+<body>
+
+<a class="skip" href="#main" style="position:absolute;left:-999px">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+ <div class="header-text"><p class="kicker">CEFR A0 &nbsp;&middot;&nbsp; Absolute Beginner &nbsp;&middot;&nbsp; Practical Vocabulary</p><h1>Cycling — Starter (A0)</h1></div>
+ <div class="toolbar">
+  <div class="set-switch" id="set-toggle" role="group" aria-label="Choose a set of 5 words"><span class="set-label">Set</span></div>
+  <button type="button" class="tool" id="btn-all" aria-pressed="false">All 20 words <span class="pl-inline">/ Wszystkie 20</span></button>
+  <button type="button" class="tool" id="btn-pl-a0" aria-pressed="true">Polish help <span class="pl-slash">/ Pomoc po polsku</span>: <b id="pl-state">ON</b></button>
+ </div></div>
+ <nav class="nav" role="tablist" aria-label="Lesson sections">
+  <button type="button" class="tab" role="tab" data-tab="learn" aria-selected="true">1. Learn <span class="pl-inline">/ Poznaj</span></button>
+  <button type="button" class="tab" role="tab" data-tab="match" aria-selected="false">2. Match <span class="pl-inline">/ Dopasuj</span></button>
+  <button type="button" class="tab" role="tab" data-tab="phrases" aria-selected="false">3. Phrases <span class="pl-inline">/ Zwroty</span></button>
+  <button type="button" class="tab" role="tab" data-tab="check" aria-selected="false">4. Check <span class="pl-inline">/ Sprawdź</span></button>
+ </nav>
+</header>
+<main id="main">
+ <p id="audio-note" hidden>Audio is not available on this device. <span class="pl" lang="pl">Dźwięk nie działa na tym urządzeniu.</span></p>
+ <section id="all20" hidden aria-label="All 20 words">
+  <h2>All 20 words <span class="pl-inline">/ Wszystkie 20 słów</span></h2>
+  <table class="sheet" id="sheet"></table>
+ </section>
+ <section class="panel" id="p-learn" role="tabpanel">
+  <h2 id="set-title"></h2>
+  <p class="lead">Look, listen and say each word. Press <strong>Listen</strong> or <strong>Slow</strong>.</p>
+  <p class="pl" lang="pl">Patrz, słuchaj i powtarzaj każde słowo. Naciśnij Listen (słuchaj) albo Slow (wolno).</p>
+  <div class="grid" id="cards"></div>
+ </section>
+ <section class="panel" id="p-match" role="tabpanel" hidden>
+  <h2>Polish &harr; English</h2>
+  <p class="lead">Click an English word, then click the Polish word it matches. Click a word in a box to take it back.</p>
+  <p class="pl" lang="pl">Kliknij angielskie słowo, a potem polskie słowo, które do niego pasuje. Kliknij słowo w ramce, żeby je cofnąć.</p>
+  <div class="bank" id="m-bank"></div><div class="tgrid" id="m-targets"></div>
+  <div class="row"><button type="button" class="btn" id="m-check">Check</button><button type="button" class="btn btn-gold" id="m-show">Show answers</button><button type="button" class="btn btn-ghost" id="m-reset">Try again</button></div>
+  <p class="pl" lang="pl">Check — sprawdź. Show answers — pokaż odpowiedzi. Try again — jeszcze raz.</p>
+  <div class="feedback" id="m-fb" aria-live="polite"></div>
+ </section>
+ <section class="panel" id="p-phrases" role="tabpanel" hidden>
+  <h2>Short phrases</h2>
+  <p class="lead">Finish each phrase. Click a word in the bank, then click the gap.</p>
+  <p class="pl" lang="pl">Dokończ każdy zwrot. Kliknij słowo w banku, a potem lukę w zdaniu.</p>
+  <div class="bank" id="p-bank"></div><div id="p-sents"></div>
+  <div class="row"><button type="button" class="btn" id="p-check">Check</button><button type="button" class="btn btn-gold" id="p-show">Show answers</button><button type="button" class="btn btn-ghost" id="p-reset">Try again</button></div>
+  <div class="feedback" id="p-fb" aria-live="polite"></div>
+ </section>
+ <section class="panel" id="p-check" role="tabpanel" hidden>
+  <h2>Quick check</h2>
+  <p class="lead">Read the clue and choose the English word. There is no rush.</p>
+  <p class="pl" lang="pl">Przeczytaj wskazówkę i wybierz angielskie słowo. Nie ma pośpiechu. Jak powiesz to po angielsku?</p>
+  <div id="q-list"></div>
+  <div class="feedback" id="q-fb" aria-live="polite"></div>
+  <div class="row"><button type="button" class="btn btn-gold" id="q-show">Show answers</button><button type="button" class="btn btn-ghost" id="q-reset">Try again</button></div>
+ </section>
+</main>
+<footer><details id="credits"><summary>Photo credits (Wikimedia Commons)</summary><ul id="credit-list"></ul></details><p>Original Starter (A0) vocabulary for experienced adult learners. Riding, safety and road terms used by UK cyclists (bike parts and repairs are in Bikes — Starter (A0)); Polish gives the usual Polish term, not a word-for-word translation. Pronunciation hints use Polish spelling: CAPITALS = stressed part, (th) = tongue between the teeth.</p></footer>
+
+<script>window.LESSON_DATA={"title": "Cycling — Starter (A0)", "sets": [{"name": "Rider Gear", "pl": "Strój rowerzysty", "words": [{"w": "cycling helmet", "pron": "SAJ-kling HEL-met", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "kask rowerowy", "ph": "Put on your cycling helmet", "phpl": "Załóż kask rowerowy", "cue": "It protects your head.", "cuepl": "Chroni twoją głowę.", "photo": "img/cycling/cycling-helmet.jpg", "credit": {"author": "SonOfWasps", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Bicycle_Helmet_0085_Transparent.png"}, "opts": ["high-vis jacket", "pannier bag", "water bottle", "cycling helmet"]}, {"w": "cycling gloves", "pron": "SAJ-kling GLAWZ", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "rękawiczki rowerowe", "ph": "Wear your cycling gloves", "phpl": "Załóż rękawiczki rowerowe", "cue": "They protect your hands.", "cuepl": "Chronią twoje dłonie.", "photo": "img/cycling/cycling-gloves.jpg", "credit": {"author": "MMRE123", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:BMX_gloves_-_palm.jpg"}, "opts": ["water bottle", "cycling helmet", "high-vis jacket", "cycling gloves"]}, {"w": "high-vis jacket", "pron": "HAJ-wiz DŻE-kyt", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "kurtka odblaskowa", "ph": "Wear a high-vis jacket", "phpl": "Załóż kurtkę odblaskową", "cue": "A bright jacket. Drivers can see you.", "cuepl": "Jaskrawa kurtka. Kierowcy cię widzą.", "photo": "img/cycling/high-vis-jacket.jpg", "credit": {"author": "Rudolph.A.furtado", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:%27London_Policemen%27_on_duty_at_%27St_James_Park%27_in_London._(cropped).jpg"}, "opts": ["water bottle", "cycling helmet", "cycling gloves", "high-vis jacket"]}, {"w": "water bottle", "pron": "ŁO-ter BO-tel", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "bidon", "ph": "Fill your water bottle", "phpl": "Napełnij bidon", "cue": "A drinks bottle on the bike frame.", "cuepl": "Butelka na napój na ramie roweru.", "photo": "img/cycling/water-bottle.jpg", "credit": {"author": "cyclonebill", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Vand_(5).jpg"}, "opts": ["cycling helmet", "high-vis jacket", "pannier bag", "water bottle"]}, {"w": "pannier bag", "pron": "PE-ni-er BEG", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "sakwa rowerowa", "ph": "Pack the pannier bag", "phpl": "Spakuj sakwę", "cue": "A bag on the rack at the back.", "cuepl": "Torba na bagażniku z tyłu.", "photo": "img/cycling/pannier-bag.jpg", "credit": {"author": "Ingolfson", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Pretty_Kewl_Bicycle,_White_Frame.jpg"}, "opts": ["high-vis jacket", "water bottle", "cycling gloves", "pannier bag"]}], "matchOrder": [3, 2, 1, 4, 0]}, {"name": "Lights & Security", "pl": "Światła i zabezpieczenia", "words": [{"w": "front bike light", "pron": "FRANT BAJK lajt", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "lampka przednia", "ph": "Check the front bike light", "phpl": "Sprawdź przednią lampkę", "cue": "A white light at the front.", "cuepl": "Białe światło z przodu.", "photo": "img/cycling/front-bike-light.jpg", "credit": {"author": "Anton Ehrola", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Headlight_(bicycle)-2.jpg"}, "opts": ["rear bike light", "reflector", "D-lock", "front bike light"]}, {"w": "rear bike light", "pron": "RIER BAJK lajt", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "lampka tylna", "ph": "Check the rear bike light", "phpl": "Sprawdź tylną lampkę", "cue": "A red light at the back.", "cuepl": "Czerwone światło z tyłu.", "photo": "img/cycling/rear-bike-light.jpg", "credit": {"author": "Singlespeedfahrer", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Fahrrad_R%C3%BCckleuchte_Sigma_Hiro.jpg"}, "opts": ["reflector", "front bike light", "bike bell", "rear bike light"]}, {"w": "reflector", "pron": "ri-FLEK-ter", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "odblask (światło odblaskowe)", "ph": "Clean the reflector", "phpl": "Wyczyść odblask", "cue": "It shines when car lights hit it.", "cuepl": "Świeci, gdy padają na niego światła auta.", "photo": "img/cycling/reflector.jpg", "credit": {"author": "Richard from Vancouver, Canada", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Red_Bike_Reflector.jpg"}, "opts": ["bike bell", "front bike light", "rear bike light", "reflector"]}, {"w": "bike bell", "pron": "BAJK BEL", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "dzwonek rowerowy", "ph": "Ring the bike bell", "phpl": "Zadzwoń dzwonkiem", "cue": "You ring it to warn people.", "cuepl": "Dzwonisz nim, żeby ostrzec ludzi.", "photo": "img/cycling/bike-bell.jpg", "credit": {"author": "Dietmar Rabich", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Rome_(Italy),_Bicycle_--_2013_--_4368.jpg"}, "opts": ["front bike light", "rear bike light", "D-lock", "bike bell"]}, {"w": "D-lock", "pron": "DI-lok", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "zapięcie U-lock (kłódka U)", "ph": "Lock it with the D-lock", "phpl": "Zapnij rower U-lockiem", "cue": "A strong metal lock shaped like a D.", "cuepl": "Mocne metalowe zapięcie w kształcie litery U.", "photo": "img/cycling/d-lock.jpg", "credit": {"author": "Petar Milošević", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:U_lock_severed_with_bolt_cutter.jpg"}, "opts": ["front bike light", "reflector", "rear bike light", "D-lock"]}], "matchOrder": [0, 4, 3, 2, 1]}, {"name": "Paths & Road", "pl": "Drogi i ścieżki", "words": [{"w": "cycle lane", "pron": "SAJ-kel LEJN", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "pas dla rowerów (droga rowerowa)", "ph": "Stay in the cycle lane", "phpl": "Jedź pasem dla rowerów", "cue": "A lane only for bikes.", "cuepl": "Pas tylko dla rowerów.", "photo": "img/cycling/cycle-lane.jpg", "credit": {"author": "Arne Hückelheim", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:RedBikeLane.JPG"}, "opts": ["pothole", "kerb", "bike rack", "cycle lane"]}, {"w": "bike rack", "pron": "BAJK REK", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "stojak na rowery", "ph": "Use the bike rack", "phpl": "Skorzystaj ze stojaka na rowery", "cue": "A metal stand for parking bikes.", "cuepl": "Metalowy stojak do parkowania rowerów.", "photo": "img/cycling/bike-rack.jpg", "credit": {"author": "boototter.eu", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Improved_stands_bicycle_parking.jpg"}, "opts": ["kerb", "level crossing", "pothole", "bike rack"]}, {"w": "kerb", "pron": "KERB", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "krawężnik", "ph": "Mind the kerb", "phpl": "Uważaj na krawężnik", "cue": "The stone edge of the pavement.", "cuepl": "Kamienna krawędź chodnika.", "photo": "img/cycling/kerb.jpg", "credit": {"author": "Michelle Arseneault", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Road_Curb.JPG"}, "opts": ["bike rack", "cycle lane", "level crossing", "kerb"]}, {"w": "pothole", "pron": "POT-hołl", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "dziura w jezdni", "ph": "Watch out for the pothole", "phpl": "Uważaj na dziurę w jezdni", "cue": "A hole in the road.", "cuepl": "Dziura w nawierzchni drogi.", "photo": "img/cycling/pothole.jpg", "credit": {"author": "Frankie Fouganthin", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Pothole_in_an_asphalt_pavement.jpg"}, "opts": ["bike rack", "level crossing", "cycle lane", "pothole"]}, {"w": "level crossing", "pron": "LE-wel KRO-sing", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "przejazd kolejowy", "ph": "Stop at the level crossing", "phpl": "Zatrzymaj się przed przejazdem kolejowym", "cue": "Where the road crosses a railway.", "cuepl": "Miejsce, gdzie droga przecina tory.", "photo": "img/cycling/level-crossing.jpg", "credit": {"author": "N Chadwick", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Andlers_Ash_Rd_(and_level_crossing_barrier)_-_geograph.org.uk_-_2629947.jpg"}, "opts": ["bike rack", "kerb", "pothole", "level crossing"]}], "matchOrder": [1, 0, 4, 3, 2]}, {"name": "Bike Types & Extras", "pl": "Rodzaje rowerów i dodatki", "words": [{"w": "electric bike", "pron": "i-LEK-tryk BAJK", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "rower elektryczny", "ph": "Charge the electric bike", "phpl": "Naładuj rower elektryczny", "cue": "A bike with a battery and a motor.", "cuepl": "Rower z baterią i silnikiem.", "photo": "img/cycling/electric-bike.jpg", "credit": {"author": "Artaxerxes", "license": "CC BY 4.0", "url": "https://commons.wikimedia.org/wiki/File:Wired_electric_bicycle_The_Harmony_Lot_Harmony_Place_downtown_Brattleboro_VT_August_2026.jpg"}, "opts": ["cargo bike", "bike trailer", "child bike seat", "electric bike"]}, {"w": "cargo bike", "pron": "KAR-goł BAJK", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "rower towarowy (cargo)", "ph": "Load the cargo bike", "phpl": "Załaduj rower cargo", "cue": "A bike with a big box for loads.", "cuepl": "Rower z dużą skrzynią na ładunek.", "photo": "img/cycling/cargo-bike.jpg", "credit": {"author": "KaiMartin (-&lt;(kmk)&gt;-)", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:LongJohn11b.jpg"}, "opts": ["bike computer", "electric bike", "bike trailer", "cargo bike"]}, {"w": "child bike seat", "pron": "CZAJLD BAJK SIT", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "fotelik rowerowy dla dziecka", "ph": "Fit the child bike seat", "phpl": "Zamontuj fotelik rowerowy", "cue": "A small seat for a child on the bike.", "cuepl": "Małe siedzenie dla dziecka na rowerze.", "photo": "img/cycling/child-bike-seat.jpg", "credit": {"author": "MIKI Yoshihito from Sapporo City, Hokkaido, Japan", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:HAMAX_Child_safety_seat._(4506790913).jpg"}, "opts": ["cargo bike", "bike computer", "bike trailer", "child bike seat"]}, {"w": "bike trailer", "pron": "BAJK TREJ-ler", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "przyczepka rowerowa", "ph": "Hitch up the bike trailer", "phpl": "Podczep przyczepkę rowerową", "cue": "A small cart pulled behind the bike.", "cuepl": "Mały wózek ciągnięty za rowerem.", "photo": "img/cycling/bike-trailer.jpg", "credit": {"author": "Hubert van Ham", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Bicycle_Trailer_for_expeditions_and_bike_vacations.jpg"}, "opts": ["electric bike", "cargo bike", "bike computer", "bike trailer"]}, {"w": "bike computer", "pron": "BAJK kom-PJU-ter", "ico": "<svg class=\"icon\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><rect x=\"8\" y=\"18\" width=\"48\" height=\"34\" rx=\"6\" fill=\"#E3EEF7\" stroke=\"#1B2A49\" stroke-width=\"3\"/><circle cx=\"32\" cy=\"35\" r=\"10\" fill=\"#fff\" stroke=\"#1B2A49\" stroke-width=\"3\"/><rect x=\"22\" y=\"11\" width=\"14\" height=\"8\" rx=\"2\" fill=\"#1B2A49\"/><\/svg>", "pl": "licznik rowerowy", "ph": "Reset the bike computer", "phpl": "Wyzeruj licznik rowerowy", "cue": "It shows your speed and distance.", "cuepl": "Pokazuje prędkość i przejechany dystans.", "photo": "img/cycling/bike-computer.jpg", "credit": {"author": "Glory Cycles", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Wahoo_RFLKT.jpg"}, "opts": ["cargo bike", "child bike seat", "electric bike", "bike computer"]}], "matchOrder": [3, 0, 1, 4, 2]}]};</script>
+<script>
+(function(){
+var D=window.LESSON_DATA,cur=0;
+function $(s,r){return (r||document).querySelector(s)}function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function pl(t){return '<span class="pl" lang="pl">'+esc(t)+'</span>'}
+function S(){return D.sets[cur]}
+function pic(w,alt){return '<span class="pic"'+(alt?'':' aria-hidden="true"')+'>'+(w.photo?'<img src="'+esc(w.photo)+'" alt="'+esc(alt||"")+'" width="320" height="220" onerror="this.parentNode.classList.add(&quot;nophoto&quot;)"><span class="fb">'+w.ico+'</span>':w.ico)+'</span>'}
+/* ---------- audio ---------- */
+var voices=[];function loadV(){try{voices=window.speechSynthesis.getVoices()||[]}catch(e){}}
+if(window.speechSynthesis){loadV();try{window.speechSynthesis.onvoiceschanged=loadV}catch(e){}}
+function noAudio(){var n=$("#audio-note");if(n)n.hidden=false}
+function speak(text,rate){
+ try{
+  if(!window.speechSynthesis||typeof window.SpeechSynthesisUtterance==="undefined"){noAudio();return false}
+  window.speechSynthesis.cancel();
+  var u=new window.SpeechSynthesisUtterance(text);u.lang="en-GB";u.rate=rate;
+  var v=null;for(var i=0;i<voices.length;i++){if(/^en[-_]GB/i.test(voices[i].lang)){v=voices[i];break}}
+  if(!v)for(var k=0;k<voices.length;k++){if(/^en[-_]US/i.test(voices[k].lang)){v=voices[k];break}}
+  if(!v)for(var m=0;m<voices.length;m++){if(/^en/i.test(voices[m].lang)){v=voices[m];break}}
+  if(v){u.voice=v;u.lang=v.lang}
+  u.onerror=function(){};window.speechSynthesis.speak(u);return true
+ }catch(e){noAudio();return false}
+}
+document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button[data-say]");if(b){e.stopPropagation();speak(b.getAttribute("data-say"),parseFloat(b.getAttribute("data-rate"))||0.95)}},true);
+function sayBtn(text,rate,label,cls){return '<button type="button" class="audio '+(cls||"")+'" data-say="'+esc(text)+'" data-rate="'+rate+'" aria-label="'+esc(label)+'">'}
+/* ---------- Learn ---------- */
+function renderLearn(){
+ var s=S();$("#set-title").innerHTML="Set "+(cur+1)+" &middot; "+esc(s.name)+' <span class="pl-inline">/ '+esc(s.pl)+"</span>";
+ $("#cards").innerHTML=s.words.map(function(w){
+  return '<article class="card" data-w="'+esc(w.w)+'"><div class="icobox">'+pic(w,w.w)+'</div><div><h3 class="term">'+esc(w.w)+'</h3>'+
+  '<p class="pron pl-inline">wymowa: <b>'+esc(w.pron)+'</b></p>'+
+  '<div class="arow">'+sayBtn(w.w,0.95,"Listen: "+w.w)+'🔊 Listen</button>'+sayBtn(w.w,0.68,"Slow: "+w.w)+'🐢 Slow</button></div>'+
+  '<p class="pl plmain" lang="pl">'+esc(w.pl)+'</p></div>'+
+  '<div class="phrase">'+sayBtn(w.ph,0.9,"Listen to the phrase: "+w.ph,"mini")+'🔊</button><span class="ph">'+esc(w.ph)+'</span></div>'+
+  '<p class="pl phpl" lang="pl">'+esc(w.phpl)+'</p></article>'}).join("");
+}
+/* ---------- Board engine (Match + Phrases) ---------- */
+function Board(o){
+ var b={sel:null,place:[],locked:[],marks:[],shown:false,order:[]};
+ function lab(id){return esc(id)}
+ b.reset=function(){b.sel=null;b.shown=false;b.place=o.slots.map(function(){return null});b.locked=o.slots.map(function(){return false});b.marks=[];b.order=shuffle(o.tiles);o.fb.innerHTML="";o.fb.className="feedback";b.paint()};
+ b.paint=function(){
+  var placed={};b.place.forEach(function(p){if(p!=null)placed[p]=1});
+  var rest=b.order.filter(function(id){return !placed[id]});
+  o.bank.innerHTML='<div class="bank-head">Word bank <span class="pl-inline">/ Bank słów</span></div><div class="bank-words">'+(rest.length?rest.map(function(id){return '<button type="button" class="tile'+(b.sel===id?" sel":"")+'" data-id="'+lab(id)+'">'+lab(id)+'</button>'}).join(""):'<span class="empty-note">All words are placed. Press Check.</span>')+'</div>';
+  $$(".tile",o.bank).forEach(function(t){t.onclick=function(){var id=t.getAttribute("data-id");b.sel=(b.sel===id?null:id);b.clear();b.paint()}});
+  o.slots.forEach(function(s,i){
+   var p=b.place[i];s.slot.innerHTML=p==null?"":'<button type="button" class="chip" data-id="'+lab(p)+'">'+lab(p)+'</button>';
+   var m=b.locked[i]?(b.shown?"shown":"ok"):(b.marks[i]||"");
+   s.host.className=s.cls+(m?" "+m:"");
+  });
+ };
+ b.clear=function(){b.marks=[]};
+ o.slots.forEach(function(s,i){s.host.onclick=function(){
+  if(b.locked[i])return;b.clear();
+  if(b.place[i]!=null){if(b.sel!=null){b.place[i]=b.sel;b.sel=null}else b.place[i]=null}
+  else if(b.sel!=null){b.place[i]=b.sel;b.sel=null}
+  b.paint()}});
+ function say(en,pls,cls){o.fb.className="feedback "+cls;o.fb.innerHTML=esc(en)+pl(pls)}
+ b.check=function(){
+  var n=o.slots.length,right=0,wrong=0,empty=0;b.marks=[];
+  o.slots.forEach(function(s,i){var p=b.place[i];
+   if(b.locked[i]){right++;return}
+   if(p==null){empty++;b.marks[i]="miss"}
+   else if(p===s.ans){right++;b.locked[i]=true}
+   else{wrong++;b.marks[i]="bad";b.place[i]=null}});
+  b.paint();
+  if(right===n)say("All "+n+" correct. Well done!","Wszystkie "+n+" poprawne. Świetnie!","good");
+  else say(right+" of "+n+" correct."+(wrong?" Red: try another word.":"")+(empty?" Amber: still empty.":""),right+" z "+n+" poprawnych."+(wrong?" Czerwone: spróbuj innego słowa.":"")+(empty?" Pomarańczowe: jeszcze puste.":""),right?"warn":"err")};
+ b.showAns=function(){o.slots.forEach(function(s,i){b.place[i]=s.ans;b.locked[i]=true});b.shown=true;b.sel=null;b.marks=[];b.paint();say("Answers shown.","Pokazano odpowiedzi.","warn")};
+ return b;
+}
+var mB,pB;
+function renderMatch(){
+ var s=S(),by={};s.words.forEach(function(w){by[w.w]=w});
+ $("#m-targets").innerHTML=s.matchOrder.map(function(i){var w=s.words[i];return '<div class="tbox" data-t="'+esc(w.w)+'">'+pic(w,"")+'<span class="plterm" lang="pl">'+esc(w.pl)+'</span><span class="tslot"></span></div>'}).join("");
+ var slots=$$("#m-targets .tbox").map(function(h){return {host:h,slot:$(".tslot",h),ans:h.getAttribute("data-t"),cls:"tbox"}});
+ mB=Board({bank:$("#m-bank"),tiles:s.words.map(function(w){return w.w}),slots:slots,fb:$("#m-fb")});mB.reset();
+}
+function renderPhrases(){
+ var s=S();
+ $("#p-sents").innerHTML=s.words.map(function(w){
+  var i=w.ph.toLowerCase().indexOf(w.w.toLowerCase());
+  return '<div class="psent">'+sayBtn(w.ph,0.9,"Listen to the phrase","mini")+'🔊</button><div class="stext">'+esc(w.ph.slice(0,i))+'<span class="slot" data-t="'+esc(w.w)+'"></span>'+esc(w.ph.slice(i+w.w.length))+'</div>'+pl(w.phpl)+'</div>'}).join("");
+ var slots=$$("#p-sents .slot").map(function(h){return {host:h,slot:h,ans:h.getAttribute("data-t"),cls:"slot"}});
+ pB=Board({bank:$("#p-bank"),tiles:s.words.map(function(w){return w.w}),slots:slots,fb:$("#p-fb")});pB.reset();
+}
+/* ---------- Quick check ---------- */
+var qs=[];
+function renderQ(){
+ var s=S();qs=s.words.map(function(w){return {w:w,done:false,tries:0,first:false}});
+ $("#q-list").innerHTML=qs.map(function(q,i){var w=q.w;
+  return '<div class="qcard" data-i="'+i+'"><p class="qcue">'+sayBtn(w.cue,0.9,"Listen to the clue","mini")+'🔊</button><span>'+esc(w.cue)+'</span></p>'+pl(w.cuepl)+
+  '<div class="opts">'+shuffle(w.opts).map(function(o){return '<button type="button" class="opt" data-w="'+esc(o)+'">'+esc(o)+'</button>'}).join("")+'</div><div class="qwhy" aria-live="polite"></div></div>'}).join("");
+ $$("#q-list .qcard").forEach(function(c,i){$$(".opt",c).forEach(function(b){b.onclick=function(){pick(i,b)}})});
+ qScore();
+}
+function qScore(){var n=qs.filter(function(q){return q.first}).length,d=qs.filter(function(q){return q.done}).length;var fb=$("#q-fb");
+ if(d===qs.length){fb.className="feedback "+(n===qs.length?"good":"warn");fb.innerHTML=n+" of "+qs.length+" right on the first try."+pl(n+" z "+qs.length+" za pierwszym razem.")}
+ else{fb.className="feedback";fb.innerHTML=""}}
+function pick(i,b){
+ var q=qs[i],c=$$("#q-list .qcard")[i],why=$(".qwhy",c);if(q.done||b.disabled)return;
+ if(b.getAttribute("data-w")===q.w.w){
+  q.done=true;if(q.tries===0)q.first=true;b.classList.add("ok");c.classList.add("ok");$$(".opt",c).forEach(function(x){x.disabled=true});
+  why.className="qwhy ok";why.innerHTML='Yes! <b>'+esc(q.w.w)+'</b> '+sayBtn(q.w.w,0.95,"Listen: "+q.w.w,"mini")+'🔊</button> '+pl("Dokładnie: "+q.w.pl)
+ }else{q.tries++;b.classList.add("amber");b.disabled=true;why.className="qwhy amber";why.innerHTML="Not quite. Try another word."+pl("Jeszcze nie. Spróbuj innego słowa.")}
+ qScore();
+}
+function qShow(){qs.forEach(function(q,i){var c=$$("#q-list .qcard")[i];if(!q.done){q.done=true;$$(".opt",c).forEach(function(x){x.disabled=true;if(x.getAttribute("data-w")===q.w.w)x.classList.add("shown")});var why=$(".qwhy",c);why.className="qwhy amber";why.innerHTML="Answer: <b>"+esc(q.w.w)+"</b> "+sayBtn(q.w.w,0.95,"Listen","mini")+"🔊</button>"}});
+ var fb=$("#q-fb");fb.className="feedback warn";fb.innerHTML="Answers shown."+pl("Pokazano odpowiedzi.")}
+/* ---------- sheet ---------- */
+function renderSheet(){
+ var h='<tr><th></th><th>English</th><th lang="pl">Polski</th><th class="pl-inline">Wymowa</th></tr>';
+ D.sets.forEach(function(s,i){h+='<tr class="setrow"><td colspan="4">Set '+(i+1)+' &middot; '+esc(s.name)+' <span class="pl-inline">/ '+esc(s.pl)+'</span></td></tr>';
+  s.words.forEach(function(w){h+='<tr><td>'+pic(w,"")+'</td><td class="en">'+esc(w.w)+'</td><td lang="pl"><span class="plterm">'+esc(w.pl)+'</span></td><td class="pl-inline">'+esc(w.pron)+'</td></tr>'})});
+ $("#sheet").innerHTML=h;
+ var cl=[];D.sets.forEach(function(s){s.words.forEach(function(w){if(w.credit)cl.push('<li><b>'+esc(w.w)+'</b>: '+esc(w.credit.author)+', '+esc(w.credit.license)+' (<a href="'+esc(w.credit.url)+'" target="_blank" rel="noopener">Commons</a>)</li>')})});
+ var cd=$("#credits");if(cl.length){$("#credit-list").innerHTML=cl.join("")}else if(cd){cd.hidden=true}}
+/* ---------- sets, tabs, Polish toggle ---------- */
+function setSet(i){cur=i;$$("#set-toggle .set-btn").forEach(function(b){var on=+b.getAttribute("data-set")===i;b.classList.toggle("is-on",on);b.setAttribute("aria-pressed",on?"true":"false")});
+ window.LESSON.vocab=S().words.map(function(w){return{word:w.w,def:w.ph,pl:w.pl}});
+ renderLearn();renderMatch();renderPhrases();renderQ()}
+function tab(n){$$(".tab").forEach(function(t){t.setAttribute("aria-selected",t.getAttribute("data-tab")===n?"true":"false")});$$(".panel").forEach(function(p){p.hidden=(p.id!=="p-"+n)});document.body.classList.remove("show-all");$("#all20").hidden=true;$("#btn-all").setAttribute("aria-pressed","false")}
+$("#set-toggle").insertAdjacentHTML("beforeend",D.sets.map(function(s,i){return '<button type="button" class="set-btn" data-set="'+i+'" aria-pressed="false" aria-label="Set '+(i+1)+': '+esc(s.name)+'">'+(i+1)+' &middot; '+esc(s.name)+'<span class="sub pl-inline">'+esc(s.pl)+'</span></button>'}).join(""));
+$$(".set-btn").forEach(function(b){b.onclick=function(){setSet(+b.getAttribute("data-set"))}});
+$$(".tab").forEach(function(t){t.onclick=function(){tab(t.getAttribute("data-tab"))}});
+$("#btn-all").onclick=function(){var on=!document.body.classList.contains("show-all");document.body.classList.toggle("show-all",on);$("#all20").hidden=!on;this.setAttribute("aria-pressed",on?"true":"false")};
+$("#m-check").onclick=function(){mB.check()};$("#m-show").onclick=function(){mB.showAns()};$("#m-reset").onclick=function(){mB.reset()};
+$("#p-check").onclick=function(){pB.check()};$("#p-show").onclick=function(){pB.showAns()};$("#p-reset").onclick=function(){pB.reset()};
+$("#q-show").onclick=qShow;$("#q-reset").onclick=renderQ;
+function plOn(){return !document.body.classList.contains("esl-pl-off")}
+function paintPl(){var on=plOn();var b=$("#btn-pl-a0");b.setAttribute("aria-pressed",on?"true":"false");$("#pl-state").textContent=on?"ON":"OFF";b.title=on?"Hide Polish help":"Show Polish help"}
+$("#btn-pl-a0").onclick=function(){var want=plOn()?"off":"on";if(window.__eslHelper&&window.__eslHelper.setPolish)window.__eslHelper.setPolish(want);else document.body.classList.toggle("esl-pl-off",want==="off");paintPl()};
+try{new MutationObserver(paintPl).observe(document.body,{attributes:true,attributeFilter:["class"]})}catch(e){}
+window.LESSON={title:D.title,vocab:[]};
+renderSheet();setSet(0);paintPl();
+})();
+</script>
+</body>
+</html>
