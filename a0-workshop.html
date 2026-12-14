@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="robots" content="noindex, nofollow">
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <title>Workshop &amp; Trades Tools — Starter (A0) &middot; Practical Vocabulary</title>
@@ -104,6 +104,11 @@ footer{max-width:1100px;margin:0 auto;padding:.5rem 1rem 1.5rem;color:var(--mute
 @media(max-width:620px){.grid{grid-template-columns:1fr}.card{grid-template-columns:110px minmax(0,1fr)}.card .icobox{width:110px;height:80px}.tbox{grid-template-columns:64px 1fr}.tbox .pic{width:60px;height:42px}.tbox .tslot{grid-column:1/3}}
 @media print{.nav,.toolbar,.row,.audio,#audio-note{display:none!important}.panel{display:none!important}#all20{display:block!important}body{background:#fff}}
 
+/* Bigger pictures (14 Dec 2026): photo on the left at ~50% of the tile, text on the right. */
+.card{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:.2rem .9rem}
+.card .icobox{width:100%;height:auto;aspect-ratio:4/3;align-self:start}
+@media(max-width:620px){.card{grid-template-columns:minmax(0,44%) minmax(0,1fr)}.card .icobox{width:100%;height:auto}}
+
 .cat-row{max-width:1100px;margin:0 auto;padding:.35rem 1rem 0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .cat-label{font-size:.72rem;font-weight:800;text-transform:uppercase;color:var(--muted);margin-right:.2rem}
 .cat-btn{font-size:.95rem;font-weight:800;color:var(--navy);background:#fff;border:2px solid var(--teal);border-radius:12px;padding:.3rem .9rem;min-height:48px;cursor:pointer;text-align:left}
@@ -113,6 +118,11 @@ footer{max-width:1100px;margin:0 auto;padding:.5rem 1rem 1.5rem;color:var(--mute
 .header-inner .cat-row{flex-basis:100%;padding:0;margin:0;order:0}
 .sheet .catrow td{background:var(--navy);color:#fff;font-weight:800;font-size:1.05rem}
 .sheet .catrow .pl-inline{color:#fff}
+/* Bigger pictures (14 Dec 2026): photo on the left at ~50% of the tile, text on the right. */
+.card{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:.2rem .9rem}
+.card .icobox{width:100%;height:auto;aspect-ratio:4/3;align-self:start}
+@media(max-width:620px){.card{grid-template-columns:minmax(0,44%) minmax(0,1fr)}.card .icobox{width:100%;height:auto}}
+
 @media print{.cat-row{display:none!important}.sheet tr{break-inside:avoid}}
 </style>
 <style id="web-polish-css">body.esl-pl-off .pl-hint,body.esl-pl-off .pl-inline,body.esl-pl-off .pl-mark,body.esl-pl-off .chip-pl,body.esl-pl-off .pl:not(button):not(input):not(select):not(textarea),body.esl-pl-off [lang='pl']:not(button):not(input):not(select):not(textarea){display:none!important}</style>
